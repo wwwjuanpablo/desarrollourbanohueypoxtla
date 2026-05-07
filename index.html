@@ -1,0 +1,2463 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Desarrollo Urbano – Presidencia Municipal de Hueypoxtla</title>
+  <meta name="description" content="Presidencia Municipal de Hueypoxtla – Desarrollo Urbano. Consulta trámites, requisitos y servicios municipales. Gobierno 2025-2027." />
+  <meta name="keywords" content="Hueypoxtla, Desarrollo Urbano, trámites municipales, licencia de construcción, ruptura de pavimento, número oficial" />
+  <meta property="og:title" content="Desarrollo Urbano – Hueypoxtla" />
+  <meta property="og:description" content="Trámites y servicios del área de Desarrollo Urbano de la Presidencia Municipal de Hueypoxtla." />
+  <meta property="og:type" content="website" />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;900&family=Lora:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ═══════════════════════════════════════
+       VARIABLES & RESET
+    ═══════════════════════════════════════ */
+    :root {
+      --verde-oscuro: #1a7a4a;
+      --verde-medio: #3dba78;
+      --verde-claro: #6fcf97;
+      --verde-teal: #1a8a7a;
+      --negro: #111111;
+      --dorado: #c8893a;
+      --gris-claro: #f5f7f5;
+      --gris-medio: #e0e8e2;
+      --blanco: #ffffff;
+      --texto: #1e2d22;
+      --texto-suave: #4a6355;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--texto);
+      background: var(--gris-claro);
+      overflow-x: hidden;
+    }
+
+    img { max-width: 100%; display: block; }
+
+    a { text-decoration: none; color: inherit; }
+
+    ul { list-style: none; }
+
+    /* ═══════════════════════════════════════
+       SCROLLBAR
+    ═══════════════════════════════════════ */
+    ::-webkit-scrollbar { width: 6px; }
+    ::-webkit-scrollbar-track { background: var(--gris-medio); }
+    ::-webkit-scrollbar-thumb { background: var(--verde-medio); border-radius: 3px; }
+
+    /* ═══════════════════════════════════════
+       TOP BAR
+    ═══════════════════════════════════════ */
+    .topbar {
+      background: var(--negro);
+      color: #ccc;
+      font-size: .75rem;
+      padding: .4rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+    .topbar a { color: var(--verde-claro); }
+    .topbar .tb-icons { display: flex; gap: .8rem; }
+    .topbar .tb-icons a {
+      display: flex; align-items: center; gap: .3rem;
+      color: #ccc; transition: color .2s;
+    }
+    .topbar .tb-icons a:hover { color: var(--verde-medio); }
+
+    /* ═══════════════════════════════════════
+       NAVBAR
+    ═══════════════════════════════════════ */
+    nav {
+      position: sticky; top: 0; z-index: 1000;
+      background: var(--blanco);
+      box-shadow: 0 2px 16px rgba(0,0,0,.12);
+      display: flex; align-items: center; justify-content: space-between;
+      padding: .7rem 2rem;
+      gap: 1rem;
+    }
+
+    .nav-brand {
+      display: flex; align-items: center; gap: .8rem;
+    }
+    .nav-brand img {
+      height: 52px; width: 52px; object-fit: contain;
+      border-radius: 50%;
+    }
+    .nav-brand-text { line-height: 1.2; }
+    .nav-brand-text .nbt-top {
+      font-size: .65rem; font-weight: 700; color: var(--dorado);
+      letter-spacing: .12em; text-transform: uppercase;
+    }
+    .nav-brand-text .nbt-main {
+      font-size: 1rem; font-weight: 900; color: var(--verde-oscuro);
+      text-transform: uppercase; letter-spacing: .04em;
+    }
+    .nav-brand-text .nbt-sub {
+      font-size: .6rem; color: var(--texto-suave); font-weight: 600;
+      letter-spacing: .08em; text-transform: uppercase;
+    }
+
+    .nav-links {
+      display: flex; align-items: center; gap: .2rem;
+      flex-wrap: wrap;
+    }
+    .nav-links a {
+      font-size: .78rem; font-weight: 700; text-transform: uppercase;
+      letter-spacing: .06em; color: var(--texto);
+      padding: .45rem .75rem; border-radius: 6px;
+      transition: background .2s, color .2s;
+      position: relative;
+    }
+    .nav-links a::after {
+      content: ''; position: absolute; bottom: 0; left: 50%;
+      transform: translateX(-50%);
+      width: 0; height: 2px; background: var(--verde-medio);
+      transition: width .25s;
+      border-radius: 2px;
+    }
+    .nav-links a:hover { color: var(--verde-oscuro); }
+    .nav-links a:hover::after { width: 70%; }
+
+    .nav-ctas { display: flex; gap: .5rem; flex-wrap: wrap; }
+
+    .btn { 
+      display: inline-flex; align-items: center; gap: .4rem;
+      font-family: 'Montserrat', sans-serif;
+      font-size: .78rem; font-weight: 700; letter-spacing: .06em;
+      text-transform: uppercase; cursor: pointer;
+      border: none; border-radius: 8px; padding: .55rem 1.1rem;
+      transition: all .2s; white-space: nowrap;
+    }
+    .btn-wa {
+      background: #25D366; color: #fff;
+      box-shadow: 0 4px 12px rgba(37,211,102,.3);
+    }
+    .btn-wa:hover { background: #1da851; transform: translateY(-1px); box-shadow: 0 6px 16px rgba(37,211,102,.4); }
+    .btn-fb {
+      background: #1877F2; color: #fff;
+      box-shadow: 0 4px 12px rgba(24,119,242,.3);
+    }
+    .btn-fb:hover { background: #1260c4; transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--verde-oscuro); color: #fff;
+      box-shadow: 0 4px 12px rgba(26,122,74,.3);
+    }
+    .btn-primary:hover { background: var(--verde-medio); transform: translateY(-2px); box-shadow: 0 8px 20px rgba(26,122,74,.4); }
+    .btn-outline {
+      background: transparent; color: var(--verde-oscuro);
+      border: 2px solid var(--verde-oscuro);
+    }
+    .btn-outline:hover { background: var(--verde-oscuro); color: #fff; }
+    .btn-lg { font-size: .9rem; padding: .75rem 1.6rem; border-radius: 10px; }
+    .btn-xl { font-size: 1rem; padding: .9rem 2rem; border-radius: 12px; }
+
+    .hamburger {
+      display: none; flex-direction: column; gap: 5px;
+      cursor: pointer; padding: .3rem;
+    }
+    .hamburger span { width: 26px; height: 3px; background: var(--verde-oscuro); border-radius: 2px; transition: all .3s; }
+
+    .mobile-menu {
+      display: none; flex-direction: column;
+      background: var(--blanco); padding: 1rem 1.5rem;
+      border-top: 1px solid var(--gris-medio);
+      gap: .3rem;
+    }
+    .mobile-menu a {
+      font-size: .85rem; font-weight: 700; color: var(--texto);
+      text-transform: uppercase; letter-spacing: .06em;
+      padding: .5rem 0; border-bottom: 1px solid var(--gris-medio);
+    }
+    .mobile-menu.active { display: flex; }
+
+    /* ═══════════════════════════════════════
+       HERO
+    ═══════════════════════════════════════ */
+    .hero {
+      position: relative; overflow: hidden;
+      background: var(--negro);
+      min-height: 92vh;
+      display: flex; align-items: center;
+    }
+
+    .hero-bg {
+      position: absolute; inset: 0;
+      background: linear-gradient(135deg, #0d1f13 0%, #1a3d22 40%, #0e2e28 100%);
+    }
+    .hero-bg::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233dba78' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    }
+
+    .hero-glow {
+      position: absolute; 
+      width: 600px; height: 600px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(61,186,120,.15) 0%, transparent 70%);
+      top: -100px; right: -100px;
+      animation: pulse-glow 5s ease-in-out infinite;
+    }
+    @keyframes pulse-glow {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.1); opacity: 0.7; }
+    }
+
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 1200px; margin: 0 auto; width: 100%;
+      padding: 5rem 2rem;
+      display: grid; grid-template-columns: 1fr 1fr;
+      gap: 4rem; align-items: center;
+    }
+
+    .hero-text { color: var(--blanco); }
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: .5rem;
+      background: rgba(61,186,120,.15);
+      border: 1px solid rgba(61,186,120,.4);
+      color: var(--verde-claro); font-size: .7rem; font-weight: 700;
+      letter-spacing: .12em; text-transform: uppercase;
+      padding: .4rem .9rem; border-radius: 20px; margin-bottom: 1.5rem;
+    }
+    .hero-badge span { width: 6px; height: 6px; border-radius: 50%; background: var(--verde-medio); animation: blink 1.5s infinite; }
+    @keyframes blink { 0%,100%{opacity:1;} 50%{opacity:.3;} }
+
+    .hero-text h1 {
+      font-size: clamp(2.4rem, 5vw, 3.8rem);
+      font-weight: 900; line-height: 1.05;
+      letter-spacing: -.02em; margin-bottom: 1rem;
+    }
+    .hero-text h1 .verde { color: var(--verde-medio); }
+    .hero-text h1 .dorado { color: var(--dorado); }
+
+    .hero-text p {
+      font-family: 'Lora', serif;
+      font-size: 1.05rem; color: rgba(255,255,255,.75);
+      line-height: 1.75; margin-bottom: 2rem;
+    }
+
+    .hero-ctas { display: flex; gap: 1rem; flex-wrap: wrap; }
+
+    .hero-stats {
+      display: flex; gap: 2rem; margin-top: 2.5rem; flex-wrap: wrap;
+    }
+    .stat { text-align: center; }
+    .stat-num {
+      font-size: 2rem; font-weight: 900; color: var(--verde-medio);
+      line-height: 1;
+    }
+    .stat-lbl { font-size: .65rem; color: rgba(255,255,255,.5); letter-spacing: .1em; text-transform: uppercase; margin-top: .3rem; }
+
+    /* Carousel hero */
+    .hero-visual {
+      position: relative;
+    }
+    .carousel-hero {
+      position: relative; overflow: hidden; border-radius: 20px;
+      box-shadow: 0 30px 80px rgba(0,0,0,.5);
+      aspect-ratio: 4/3;
+      border: 2px solid rgba(61,186,120,.25);
+    }
+    .carousel-hero .slide {
+      position: absolute; inset: 0;
+      background: var(--verde-oscuro);
+      display: flex; align-items: center; justify-content: center;
+      transition: opacity .6s ease, transform .6s ease;
+      opacity: 0; transform: scale(1.03);
+    }
+    .carousel-hero .slide.active { opacity: 1; transform: scale(1); }
+    .carousel-hero .slide img {
+      width: 100%; height: 100%; object-fit: cover;
+    }
+    .carousel-hero .slide .slide-overlay {
+      position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(0,0,0,.7) 0%, transparent 60%);
+    }
+    .carousel-hero .slide .slide-caption {
+      position: absolute; bottom: 1.2rem; left: 1.2rem; right: 1.2rem;
+      color: #fff; font-size: .82rem; font-weight: 700;
+      letter-spacing: .05em; text-transform: uppercase;
+    }
+
+    .carousel-controls {
+      position: absolute; bottom: 1rem; right: 1rem;
+      display: flex; gap: .5rem; z-index: 5;
+    }
+    .carousel-controls button {
+      width: 32px; height: 32px; border-radius: 50%;
+      background: rgba(255,255,255,.2); border: 1px solid rgba(255,255,255,.4);
+      color: #fff; cursor: pointer; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+      backdrop-filter: blur(4px);
+    }
+    .carousel-controls button:hover { background: var(--verde-medio); border-color: var(--verde-medio); }
+
+    .carousel-dots {
+      display: flex; gap: .4rem; justify-content: center; margin-top: 1rem;
+    }
+    .carousel-dots span {
+      width: 8px; height: 8px; border-radius: 50%;
+      background: rgba(255,255,255,.3); cursor: pointer; transition: all .2s;
+    }
+    .carousel-dots span.active { background: var(--verde-medio); width: 24px; border-radius: 4px; }
+
+    /* Slide placeholders */
+    .slide-placeholder {
+      width: 100%; height: 100%;
+      display: flex; flex-direction: column; align-items: center; justify-content: center;
+      color: rgba(255,255,255,.4); gap: .5rem;
+      background: linear-gradient(135deg, #1a3d22, #0e2e28);
+    }
+    .slide-placeholder svg { width: 60px; height: 60px; opacity: .3; }
+    .slide-placeholder p { font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; opacity: .5; }
+
+    /* ═══════════════════════════════════════
+       SERVICES BAND
+    ═══════════════════════════════════════ */
+    .services-band {
+      background: var(--verde-oscuro);
+      padding: 1rem 2rem;
+    }
+    .services-band-inner {
+      max-width: 1200px; margin: 0 auto;
+      display: flex; flex-wrap: wrap; gap: .5rem; justify-content: center;
+    }
+    .service-pill {
+      display: flex; align-items: center; gap: .5rem;
+      background: rgba(255,255,255,.1); color: #fff;
+      font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .08em;
+      padding: .45rem 1rem; border-radius: 20px; border: 1px solid rgba(255,255,255,.15);
+      transition: all .2s; cursor: default;
+    }
+    .service-pill:hover { background: rgba(255,255,255,.2); }
+    .service-pill .dot { width: 5px; height: 5px; border-radius: 50%; background: var(--verde-claro); }
+
+    /* ═══════════════════════════════════════
+       SECTION COMMON
+    ═══════════════════════════════════════ */
+    section { padding: 5rem 2rem; }
+
+    .container { max-width: 1200px; margin: 0 auto; width: 100%; }
+
+    .section-header { text-align: center; margin-bottom: 3.5rem; }
+    .section-tag {
+      display: inline-block;
+      font-size: .65rem; font-weight: 700; letter-spacing: .18em;
+      text-transform: uppercase; color: var(--verde-teal);
+      margin-bottom: .7rem;
+    }
+    .section-header h2 {
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem); font-weight: 900;
+      color: var(--negro); line-height: 1.1; letter-spacing: -.02em;
+    }
+    .section-header h2 .accent { color: var(--verde-oscuro); }
+    .section-header p {
+      font-family: 'Lora', serif;
+      color: var(--texto-suave); font-size: 1rem; margin-top: .8rem;
+      max-width: 600px; margin-left: auto; margin-right: auto; line-height: 1.7;
+    }
+    .divider {
+      width: 50px; height: 4px; border-radius: 2px;
+      background: linear-gradient(90deg, var(--verde-oscuro), var(--verde-medio));
+      margin: 1rem auto 0;
+    }
+
+    /* ═══════════════════════════════════════
+       TRAMITES CARDS
+    ═══════════════════════════════════════ */
+    #tramites { background: var(--blanco); }
+
+    .tramites-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .tramite-card {
+      background: var(--gris-claro);
+      border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--gris-medio);
+      transition: all .3s; cursor: pointer;
+    }
+    .tramite-card:hover { transform: translateY(-6px); box-shadow: 0 20px 50px rgba(0,0,0,.1); border-color: var(--verde-medio); }
+
+    .tramite-card-header {
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      padding: 1.5rem; display: flex; align-items: flex-start; gap: 1rem;
+    }
+    .tramite-icon {
+      width: 48px; height: 48px; border-radius: 12px;
+      background: rgba(255,255,255,.2); display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .tramite-icon svg { width: 26px; height: 26px; stroke: #fff; }
+    .tramite-card-header h3 {
+      color: #fff; font-size: 1rem; font-weight: 800; line-height: 1.3;
+    }
+
+    .tramite-card-body { padding: 1.5rem; }
+    .req-list { display: flex; flex-direction: column; gap: .6rem; }
+    .req-item {
+      display: flex; align-items: flex-start; gap: .65rem;
+      font-size: .8rem; color: var(--texto-suave); line-height: 1.5;
+    }
+    .req-num {
+      width: 20px; height: 20px; border-radius: 50%;
+      background: var(--verde-oscuro); color: #fff;
+      font-size: .6rem; font-weight: 700;
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0; margin-top: .05rem;
+    }
+
+    .tramite-card-footer {
+      padding: 1rem 1.5rem;
+      border-top: 1px solid var(--gris-medio);
+      display: flex; justify-content: flex-end;
+    }
+    .btn-sm {
+      font-size: .72rem; padding: .4rem .9rem; border-radius: 6px;
+    }
+
+    /* ═══════════════════════════════════════
+       ACCORDION
+    ═══════════════════════════════════════ */
+    #preguntas { background: var(--gris-claro); }
+    .accordion { display: flex; flex-direction: column; gap: .8rem; max-width: 800px; margin: 0 auto; }
+    .accordion-item {
+      background: var(--blanco); border-radius: 12px;
+      border: 1px solid var(--gris-medio); overflow: hidden;
+      transition: box-shadow .2s;
+    }
+    .accordion-item:hover { box-shadow: 0 4px 20px rgba(0,0,0,.07); }
+    .accordion-trigger {
+      width: 100%; padding: 1.1rem 1.4rem;
+      display: flex; justify-content: space-between; align-items: center;
+      cursor: pointer; background: none; border: none; font-family: 'Montserrat', sans-serif;
+      font-size: .88rem; font-weight: 700; color: var(--texto); text-align: left; gap: 1rem;
+    }
+    .accordion-trigger .arrow {
+      width: 24px; height: 24px; border-radius: 50%; flex-shrink: 0;
+      background: var(--gris-medio); display: flex; align-items: center; justify-content: center;
+      transition: background .2s, transform .3s;
+      font-size: .7rem; color: var(--verde-oscuro);
+    }
+    .accordion-trigger.open .arrow { background: var(--verde-medio); color: #fff; transform: rotate(180deg); }
+    .accordion-body {
+      max-height: 0; overflow: hidden; transition: max-height .35s ease, padding .35s;
+      padding: 0 1.4rem; font-size: .83rem; color: var(--texto-suave); line-height: 1.75;
+    }
+    .accordion-body.open { max-height: 400px; padding: .1rem 1.4rem 1.2rem; }
+
+    /* ═══════════════════════════════════════
+       VIDEO SECTION
+    ═══════════════════════════════════════ */
+    #video { background: var(--negro); padding: 5rem 2rem; }
+    #video .section-header h2 { color: var(--blanco); }
+    #video .section-header p { color: rgba(255,255,255,.55); }
+    #video .section-tag { color: var(--verde-claro); }
+
+    .video-wrapper {
+      max-width: 900px; margin: 0 auto;
+      border-radius: 20px; overflow: hidden;
+      box-shadow: 0 40px 100px rgba(0,0,0,.5);
+      border: 2px solid rgba(61,186,120,.25);
+      position: relative;
+    }
+    .video-wrapper video {
+      width: 100%; display: block;
+      max-height: 520px; object-fit: cover;
+    }
+    .video-placeholder {
+      width: 100%; aspect-ratio: 16/9;
+      background: linear-gradient(135deg, #1a3d22, #0e2e28);
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      gap: 1rem; color: rgba(255,255,255,.4);
+    }
+    .video-placeholder svg { width: 80px; height: 80px; opacity: .3; }
+    .video-placeholder p { font-size: .8rem; letter-spacing: .12em; text-transform: uppercase; opacity: .5; }
+    .play-btn {
+      position: absolute; top: 50%; left: 50%;
+      transform: translate(-50%,-50%);
+      width: 72px; height: 72px; border-radius: 50%;
+      background: rgba(61,186,120,.9);
+      display: flex; align-items: center; justify-content: center;
+      cursor: pointer; transition: transform .2s, background .2s;
+      box-shadow: 0 8px 30px rgba(61,186,120,.4);
+    }
+    .play-btn:hover { transform: translate(-50%,-50%) scale(1.1); background: var(--verde-medio); }
+    .play-btn svg { width: 30px; height: 30px; fill: #fff; margin-left: 4px; }
+
+    /* ═══════════════════════════════════════
+       GALLERY SECTION
+    ═══════════════════════════════════════ */
+    #galeria { background: var(--blanco); }
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      grid-template-rows: auto auto;
+      gap: 1rem;
+    }
+    .gal-item {
+      border-radius: 12px; overflow: hidden;
+      position: relative; cursor: pointer;
+      background: var(--gris-medio);
+    }
+    .gal-item img {
+      width: 100%; height: 100%; object-fit: cover;
+      transition: transform .5s;
+    }
+    .gal-item:hover img { transform: scale(1.06); }
+    .gal-item::after {
+      content: ''; position: absolute; inset: 0;
+      background: linear-gradient(to top, rgba(26,122,74,.4), transparent);
+      opacity: 0; transition: opacity .3s;
+    }
+    .gal-item:hover::after { opacity: 1; }
+    .gal-item.big { grid-row: span 2; min-height: 340px; }
+    .gal-item:not(.big) { height: 160px; }
+
+    .gal-placeholder {
+      width: 100%; height: 100%;
+      min-height: inherit;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      background: linear-gradient(135deg, var(--gris-medio), var(--verde-claro)20);
+      gap: .4rem; color: var(--texto-suave);
+    }
+    .gal-placeholder svg { width: 36px; height: 36px; opacity: .4; }
+    .gal-placeholder p { font-size: .65rem; text-transform: uppercase; letter-spacing: .1em; opacity: .5; }
+
+    /* Modal */
+    .modal-overlay {
+      position: fixed; inset: 0; z-index: 2000;
+      background: rgba(0,0,0,.9);
+      display: none; align-items: center; justify-content: center;
+      padding: 2rem;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-content { max-width: 90vw; max-height: 90vh; border-radius: 12px; overflow: hidden; }
+    .modal-close {
+      position: fixed; top: 1.5rem; right: 1.5rem;
+      width: 40px; height: 40px; border-radius: 50%;
+      background: rgba(255,255,255,.2); border: none; color: #fff;
+      font-size: 1.4rem; cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .modal-close:hover { background: rgba(255,255,255,.35); }
+
+    /* ═══════════════════════════════════════
+       CONTACTO
+    ═══════════════════════════════════════ */
+    #contacto { background: var(--gris-claro); }
+
+    .contact-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: start;
+    }
+
+    .contact-info h3 {
+      font-size: 1.3rem; font-weight: 900; color: var(--negro); margin-bottom: 1.5rem;
+    }
+    .contact-item {
+      display: flex; align-items: flex-start; gap: 1rem; margin-bottom: 1.2rem;
+    }
+    .contact-icon {
+      width: 44px; height: 44px; border-radius: 10px;
+      background: var(--verde-oscuro); display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .contact-icon svg { width: 20px; height: 20px; stroke: #fff; }
+    .contact-item-text label { font-size: .65rem; letter-spacing: .12em; text-transform: uppercase; color: var(--texto-suave); font-weight: 700; }
+    .contact-item-text p { font-size: .9rem; color: var(--negro); font-weight: 600; margin-top: .2rem; }
+    .contact-item-text a { color: var(--verde-oscuro); }
+    .contact-item-text a:hover { text-decoration: underline; }
+
+    .social-btns { display: flex; gap: .8rem; margin-top: 1.5rem; flex-wrap: wrap; }
+
+    /* Form */
+    .contact-form { background: var(--blanco); border-radius: 20px; padding: 2rem; box-shadow: 0 8px 40px rgba(0,0,0,.07); }
+    .contact-form h3 { font-size: 1.1rem; font-weight: 900; margin-bottom: 1.5rem; color: var(--negro); }
+
+    .form-group { margin-bottom: 1.2rem; }
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+    .form-group label { display: block; font-size: .72rem; font-weight: 700; text-transform: uppercase; letter-spacing: .09em; color: var(--texto-suave); margin-bottom: .5rem; }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      width: 100%; padding: .7rem 1rem;
+      border: 2px solid var(--gris-medio); border-radius: 8px;
+      font-family: 'Montserrat', sans-serif; font-size: .85rem; color: var(--texto);
+      background: var(--gris-claro); outline: none;
+      transition: border-color .2s, box-shadow .2s;
+    }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--verde-medio); 
+      box-shadow: 0 0 0 3px rgba(61,186,120,.15);
+      background: var(--blanco);
+    }
+    .form-group textarea { resize: vertical; min-height: 110px; }
+    .form-success {
+      display: none; padding: 1rem; border-radius: 8px;
+      background: rgba(61,186,120,.1); border: 1px solid var(--verde-medio);
+      color: var(--verde-oscuro); font-size: .85rem; font-weight: 600;
+      margin-top: 1rem; text-align: center;
+    }
+
+    /* ═══════════════════════════════════════
+       MAPA
+    ═══════════════════════════════════════ */
+    #mapa { background: var(--blanco); padding: 5rem 2rem; }
+    .map-wrapper {
+      border-radius: 20px; overflow: hidden;
+      box-shadow: 0 8px 40px rgba(0,0,0,.1);
+      border: 2px solid var(--gris-medio);
+      height: 420px;
+    }
+    .map-wrapper iframe { width: 100%; height: 100%; border: none; display: block; }
+
+    /* ═══════════════════════════════════════
+       AVISO / ALERT BANNER
+    ═══════════════════════════════════════ */
+    .alert-banner {
+      background: linear-gradient(90deg, var(--dorado), #e8a050);
+      color: #fff; padding: 1rem 2rem;
+      display: flex; align-items: center; gap: 1rem;
+      flex-wrap: wrap; justify-content: center;
+    }
+    .alert-banner p { font-size: .82rem; font-weight: 600; }
+    .alert-banner strong { font-weight: 900; }
+
+    /* ═══════════════════════════════════════
+       BREADCRUMB + BACK-TO-TOP
+    ═══════════════════════════════════════ */
+    .back-to-top {
+      position: fixed; bottom: 5.5rem; right: 1.5rem; z-index: 900;
+      width: 44px; height: 44px; border-radius: 50%;
+      background: var(--verde-oscuro); color: #fff;
+      border: none; cursor: pointer; font-size: 1.2rem;
+      display: none; align-items: center; justify-content: center;
+      box-shadow: 0 4px 16px rgba(0,0,0,.2);
+      transition: background .2s, transform .2s;
+    }
+    .back-to-top.visible { display: flex; }
+    .back-to-top:hover { background: var(--verde-medio); transform: translateY(-3px); }
+
+    .whatsapp-float {
+      position: fixed; bottom: 1.5rem; right: 1.5rem; z-index: 900;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: #25D366; color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 20px rgba(37,211,102,.4);
+      transition: transform .2s, box-shadow .2s;
+      animation: wa-bounce 3s ease-in-out infinite;
+    }
+    .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 10px 30px rgba(37,211,102,.5); animation: none; }
+    .whatsapp-float svg { width: 28px; height: 28px; fill: #fff; }
+    @keyframes wa-bounce {
+      0%,100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* ═══════════════════════════════════════
+       NOSOTROS SECTION
+    ═══════════════════════════════════════ */
+    #nosotros { background: var(--blanco); }
+    .nosotros-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: center;
+    }
+    .nosotros-text h2 {
+      font-size: clamp(1.8rem, 3vw, 2.5rem); font-weight: 900; line-height: 1.1;
+      margin-bottom: 1.2rem;
+    }
+    .nosotros-text p {
+      font-family: 'Lora', serif; color: var(--texto-suave); line-height: 1.8;
+      margin-bottom: 1rem;
+    }
+    .values-grid {
+      display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem;
+    }
+    .value-card {
+      background: var(--gris-claro); border-radius: 12px; padding: 1.2rem;
+      border-left: 4px solid var(--verde-medio);
+    }
+    .value-card h4 { font-size: .82rem; font-weight: 800; color: var(--negro); margin-bottom: .4rem; }
+    .value-card p { font-size: .75rem; color: var(--texto-suave); line-height: 1.6; }
+
+    .nosotros-visual {
+      border-radius: 20px; overflow: hidden;
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      padding: 3rem; color: #fff; text-align: center;
+      position: relative;
+    }
+    .nosotros-visual::before {
+      content: ''; position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='40' height='40' viewBox='0 0 40 40' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23fff' fill-opacity='0.04'%3E%3Cpath d='M20 20c0-5.5-4.5-10-10-10S0 14.5 0 20s4.5 10 10 10 10-4.5 10-10zm10 0c0 5.5 4.5 10 10 10s10-4.5 10-10-4.5-10-10-10-10 4.5-10 10z'/%3E%3C/g%3E%3C/svg%3E");
+    }
+    .nos-logo { width: 120px; height: 120px; margin: 0 auto 1.5rem; border-radius: 50%; background: rgba(255,255,255,.15); padding: 12px; }
+    .nos-logo img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
+    .nosotros-visual h3 { font-size: 1.4rem; font-weight: 900; margin-bottom: .5rem; }
+    .nosotros-visual p { font-size: .85rem; opacity: .8; line-height: 1.6; margin-bottom: 1.5rem; }
+    .gobierno-periodo {
+      display: inline-block;
+      background: rgba(255,255,255,.15); border: 1px solid rgba(255,255,255,.3);
+      color: var(--dorado); font-size: .7rem; font-weight: 700;
+      letter-spacing: .15em; text-transform: uppercase;
+      padding: .4rem 1rem; border-radius: 20px;
+    }
+
+    /* ═══════════════════════════════════════
+       HORARIOS
+    ═══════════════════════════════════════ */
+    #horarios { background: var(--gris-claro); }
+    .horarios-card {
+      max-width: 700px; margin: 0 auto;
+      background: var(--blanco); border-radius: 20px;
+      box-shadow: 0 8px 40px rgba(0,0,0,.07); overflow: hidden;
+    }
+    .horarios-card-header {
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      padding: 1.5rem 2rem; display: flex; align-items: center; gap: 1rem;
+    }
+    .horarios-card-header svg { width: 36px; height: 36px; stroke: #fff; }
+    .horarios-card-header h3 { color: #fff; font-size: 1.1rem; font-weight: 800; }
+    .horarios-table { width: 100%; }
+    .horarios-table tr { border-bottom: 1px solid var(--gris-medio); }
+    .horarios-table tr:last-child { border-bottom: none; }
+    .horarios-table td { padding: 1rem 2rem; font-size: .88rem; }
+    .horarios-table td:first-child { font-weight: 700; color: var(--negro); }
+    .horarios-table td:last-child { color: var(--texto-suave); text-align: right; }
+    .horarios-table tr.cerrado td { color: #aaa; }
+    .badge-open { background: rgba(61,186,120,.1); color: var(--verde-oscuro); font-size: .65rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: .25rem .6rem; border-radius: 20px; }
+    .badge-closed { background: rgba(220,38,38,.08); color: #dc2626; font-size: .65rem; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; padding: .25rem .6rem; border-radius: 20px; }
+
+    /* ═══════════════════════════════════════
+       CATÁLOGO CARDS
+    ═══════════════════════════════════════ */
+    .catalogo-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(290px, 1fr));
+      gap: 1.4rem;
+    }
+    .cat-card {
+      background: var(--blanco); border-radius: 16px;
+      border: 1px solid var(--gris-medio);
+      display: flex; flex-direction: column;
+      overflow: hidden; transition: all .3s;
+    }
+    .cat-card:hover { transform: translateY(-5px); box-shadow: 0 18px 45px rgba(0,0,0,.1); border-color: var(--verde-medio); }
+    .cat-icon-wrap {
+      padding: 1.1rem 1.3rem; display: flex; align-items: center; gap: .7rem;
+    }
+    .cat-icon-wrap svg { width: 22px; height: 22px; stroke: #fff; flex-shrink: 0; }
+    .cat-body { padding: 1.1rem 1.3rem; flex: 1; }
+    .cat-body h3 { font-size: .88rem; font-weight: 800; color: var(--negro); margin-bottom: .5rem; line-height: 1.35; }
+    .cat-desc { font-size: .75rem; color: var(--texto-suave); line-height: 1.6; margin-bottom: .8rem; }
+    .cat-tags { margin-bottom: .8rem; }
+    .cat-tag {
+      display: inline-block; font-size: .65rem; font-weight: 600;
+      background: rgba(26,122,74,.08); color: var(--verde-oscuro);
+      border-radius: 20px; padding: .25rem .65rem;
+      border: 1px solid rgba(26,122,74,.18); line-height: 1.7;
+    }
+    .cat-meta { display: flex; gap: .6rem; flex-wrap: wrap; }
+    .cat-meta-item {
+      font-size: .72rem; color: var(--texto-suave);
+      background: var(--gris-claro); border-radius: 6px; padding: .25rem .6rem;
+    }
+    .cat-meta-item.cost { color: var(--dorado); background: rgba(200,137,58,.08); font-weight: 700; }
+    .cat-cta {
+      display: block; text-align: center;
+      background: var(--gris-claro); color: var(--verde-oscuro);
+      font-size: .72rem; font-weight: 800; letter-spacing: .07em;
+      text-transform: uppercase; padding: .75rem;
+      border-top: 1px solid var(--gris-medio);
+      transition: background .2s, color .2s;
+    }
+    .cat-cta:hover { background: var(--verde-oscuro); color: #fff; }
+    .cat-badge-size {
+      display: inline-block; background: rgba(26,122,74,.12);
+      color: var(--verde-oscuro); font-size: .65rem; font-weight: 700;
+      padding: .15rem .5rem; border-radius: 8px; margin-left: .3rem;
+      vertical-align: middle;
+    }
+
+    /* ═══════════════════════════════════════
+       BLOG / NOTICIAS
+    ═══════════════════════════════════════ */
+    #noticias { background: var(--blanco); }
+    .noticias-grid {
+      display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem;
+    }
+    .noticia-card {
+      background: var(--gris-claro); border-radius: 16px; overflow: hidden;
+      border: 1px solid var(--gris-medio); transition: all .3s;
+    }
+    .noticia-card:hover { transform: translateY(-4px); box-shadow: 0 16px 40px rgba(0,0,0,.1); }
+    .noticia-img {
+      height: 160px; background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.3);
+      position: relative; overflow: hidden;
+    }
+    .noticia-img img { width: 100%; height: 100%; object-fit: cover; }
+    .noticia-img .noticia-cat {
+      position: absolute; top: .8rem; left: .8rem;
+      background: var(--dorado); color: #fff; font-size: .62rem; font-weight: 800;
+      letter-spacing: .1em; text-transform: uppercase; padding: .25rem .7rem; border-radius: 20px;
+    }
+    .noticia-body { padding: 1.3rem; }
+    .noticia-body .date { font-size: .68rem; color: var(--texto-suave); letter-spacing: .08em; margin-bottom: .5rem; }
+    .noticia-body h4 { font-size: .9rem; font-weight: 800; line-height: 1.4; margin-bottom: .6rem; color: var(--negro); }
+    .noticia-body p { font-size: .78rem; color: var(--texto-suave); line-height: 1.65; }
+    .noticia-link {
+      display: inline-flex; align-items: center; gap: .3rem;
+      font-size: .72rem; font-weight: 700; color: var(--verde-oscuro);
+      margin-top: .8rem; letter-spacing: .05em; text-transform: uppercase;
+      transition: gap .2s;
+    }
+    .noticia-link:hover { gap: .5rem; }
+
+    /* ═══════════════════════════════════════
+       CTA SECTION
+    ═══════════════════════════════════════ */
+    .cta-section {
+      background: linear-gradient(135deg, var(--negro) 0%, #1a3d22 100%);
+      padding: 5rem 2rem; text-align: center; color: #fff;
+    }
+    .cta-section h2 {
+      font-size: clamp(1.8rem, 3.5vw, 3rem); font-weight: 900;
+      margin-bottom: 1rem; line-height: 1.1;
+    }
+    .cta-section p {
+      font-family: 'Lora', serif; color: rgba(255,255,255,.7);
+      font-size: 1rem; margin-bottom: 2.5rem; max-width: 550px; margin-left: auto; margin-right: auto;
+    }
+    .cta-btns { display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap; }
+
+    /* ═══════════════════════════════════════
+       FOOTER
+    ═══════════════════════════════════════ */
+    footer {
+      background: var(--negro); color: rgba(255,255,255,.7);
+      padding: 4rem 2rem 2rem;
+    }
+    .footer-grid {
+      display: grid; grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 3rem; max-width: 1200px; margin: 0 auto;
+      padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,.1);
+    }
+    .footer-brand img { width: 70px; margin-bottom: 1rem; }
+    .footer-brand p { font-size: .8rem; line-height: 1.7; opacity: .65; margin-bottom: 1.2rem; }
+    .footer-col h4 {
+      color: #fff; font-size: .72rem; font-weight: 800; letter-spacing: .15em;
+      text-transform: uppercase; margin-bottom: 1rem;
+    }
+    .footer-col ul { display: flex; flex-direction: column; gap: .5rem; }
+    .footer-col ul li a { font-size: .8rem; transition: color .2s; }
+    .footer-col ul li a:hover { color: var(--verde-claro); }
+    .footer-bottom {
+      max-width: 1200px; margin: 2rem auto 0;
+      display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 1rem;
+      font-size: .72rem; opacity: .5;
+    }
+
+    /* ═══════════════════════════════════════
+       RESPONSIVE
+    ═══════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .hero-content { grid-template-columns: 1fr; gap: 2.5rem; }
+      .hero-visual { max-width: 560px; }
+      .nosotros-grid { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links, .nav-ctas { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { padding: 3.5rem 1rem; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .gal-item.big { grid-row: span 1; }
+      .gallery-grid .gal-item:nth-child(n+5) { display: none; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 1.5rem; }
+      .values-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 480px) {
+      .hero-stats { gap: 1.2rem; }
+      .tramites-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr; }
+      .gal-item.big, .gal-item:not(.big) { height: 200px; }
+    }
+
+    /* ═══════════════════════════════════════
+       ANIMATIONS
+    ═══════════════════════════════════════ */
+    .fade-up {
+      opacity: 0; transform: translateY(30px);
+      transition: opacity .6s ease, transform .6s ease;
+    }
+    .fade-up.visible { opacity: 1; transform: translateY(0); }
+
+    /* ═══════════════════════════════════════
+       CHATBOT
+    ═══════════════════════════════════════ */
+    .chat-fab {
+      position: fixed; bottom: 1.5rem; left: 1.5rem; z-index: 950;
+      width: 56px; height: 56px; border-radius: 50%;
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      color: #fff; border: none; cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 6px 20px rgba(26,122,74,.4);
+      transition: transform .25s, box-shadow .25s;
+    }
+    .chat-fab:hover { transform: scale(1.1); box-shadow: 0 10px 28px rgba(26,122,74,.5); }
+    .chat-fab svg { width: 26px; height: 26px; }
+    .chat-badge {
+      position: absolute; top: -4px; right: -4px;
+      width: 18px; height: 18px; border-radius: 50%;
+      background: var(--dorado); color: #fff;
+      font-size: .6rem; font-weight: 900;
+      display: flex; align-items: center; justify-content: center;
+      animation: blink 1.8s infinite;
+    }
+
+    .chatbot-window {
+      position: fixed; bottom: 5.5rem; left: 1.5rem; z-index: 950;
+      width: 340px; max-width: calc(100vw - 3rem);
+      background: var(--blanco);
+      border-radius: 20px;
+      box-shadow: 0 20px 60px rgba(0,0,0,.18);
+      border: 1px solid var(--gris-medio);
+      display: flex; flex-direction: column;
+      overflow: hidden;
+      transform: scale(.85) translateY(20px);
+      opacity: 0; pointer-events: none;
+      transition: transform .3s cubic-bezier(.34,1.56,.64,1), opacity .25s;
+      max-height: 520px;
+    }
+    .chatbot-window.open {
+      transform: scale(1) translateY(0);
+      opacity: 1; pointer-events: all;
+    }
+
+    .chat-header {
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      padding: 1rem 1.2rem;
+      display: flex; align-items: center; gap: .8rem; flex-shrink: 0;
+    }
+    .chat-avatar {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: rgba(255,255,255,.2);
+      display: flex; align-items: center; justify-content: center;
+      flex-shrink: 0;
+    }
+    .chat-avatar svg { width: 20px; height: 20px; stroke: #fff; }
+    .chat-header-info { flex: 1; }
+    .chat-header-info strong { display: block; color: #fff; font-size: .85rem; font-weight: 800; }
+    .chat-header-info span { color: rgba(255,255,255,.75); font-size: .68rem; }
+    .chat-status { width: 8px; height: 8px; border-radius: 50%; background: #4ade80; animation: blink 2s infinite; }
+    .chat-close-btn {
+      background: rgba(255,255,255,.15); border: none; color: #fff;
+      width: 28px; height: 28px; border-radius: 50%;
+      cursor: pointer; font-size: 1rem;
+      display: flex; align-items: center; justify-content: center;
+      transition: background .2s;
+    }
+    .chat-close-btn:hover { background: rgba(255,255,255,.3); }
+
+    .chat-messages {
+      flex: 1; overflow-y: auto; padding: 1rem;
+      display: flex; flex-direction: column; gap: .75rem;
+      scroll-behavior: smooth;
+    }
+    .chat-messages::-webkit-scrollbar { width: 4px; }
+    .chat-messages::-webkit-scrollbar-thumb { background: var(--gris-medio); border-radius: 2px; }
+
+    .msg {
+      display: flex; gap: .5rem; align-items: flex-end;
+      animation: msgIn .25s ease;
+    }
+    @keyframes msgIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .msg.user { flex-direction: row-reverse; }
+
+    .msg-bubble {
+      max-width: 80%; padding: .65rem .9rem;
+      border-radius: 16px; font-size: .78rem; line-height: 1.6;
+    }
+    .msg.bot .msg-bubble {
+      background: var(--gris-claro); color: var(--texto);
+      border-bottom-left-radius: 4px;
+    }
+    .msg.user .msg-bubble {
+      background: var(--verde-oscuro); color: #fff;
+      border-bottom-right-radius: 4px;
+    }
+    .msg-avatar {
+      width: 26px; height: 26px; border-radius: 50%; flex-shrink: 0;
+      background: linear-gradient(135deg, var(--verde-oscuro), var(--verde-teal));
+      display: flex; align-items: center; justify-content: center;
+      font-size: .7rem; color: #fff; font-weight: 800;
+    }
+
+    .chat-typing {
+      display: none; align-items: center; gap: .35rem; padding: .5rem .9rem;
+    }
+    .chat-typing.show { display: flex; }
+    .typing-dot {
+      width: 7px; height: 7px; border-radius: 50%;
+      background: var(--verde-medio); opacity: .5;
+      animation: typing-bounce .9s infinite;
+    }
+    .typing-dot:nth-child(2) { animation-delay: .18s; }
+    .typing-dot:nth-child(3) { animation-delay: .36s; }
+    @keyframes typing-bounce {
+      0%,100% { transform: translateY(0); opacity: .5; }
+      50% { transform: translateY(-5px); opacity: 1; }
+    }
+
+    .chat-quick {
+      padding: .6rem 1rem; display: flex; flex-wrap: wrap; gap: .4rem; flex-shrink: 0;
+      border-top: 1px solid var(--gris-medio);
+    }
+    .qbtn {
+      font-size: .68rem; font-weight: 700; font-family: 'Montserrat', sans-serif;
+      padding: .3rem .7rem; border-radius: 20px; cursor: pointer;
+      background: rgba(26,122,74,.1); color: var(--verde-oscuro);
+      border: 1px solid rgba(26,122,74,.25);
+      transition: all .18s; white-space: nowrap;
+    }
+    .qbtn:hover { background: var(--verde-oscuro); color: #fff; }
+
+    .chat-input-row {
+      padding: .75rem 1rem; display: flex; gap: .5rem; flex-shrink: 0;
+      border-top: 1px solid var(--gris-medio);
+    }
+    .chat-input {
+      flex: 1; padding: .55rem .9rem; border-radius: 20px;
+      border: 2px solid var(--gris-medio); font-family: 'Montserrat', sans-serif;
+      font-size: .8rem; color: var(--texto); outline: none;
+      transition: border-color .2s;
+    }
+    .chat-input:focus { border-color: var(--verde-medio); }
+    .chat-send {
+      width: 38px; height: 38px; border-radius: 50%;
+      background: var(--verde-oscuro); border: none; color: #fff;
+      cursor: pointer; display: flex; align-items: center; justify-content: center;
+      transition: background .2s, transform .15s;
+      flex-shrink: 0;
+    }
+    .chat-send:hover { background: var(--verde-medio); transform: scale(1.1); }
+    .chat-send svg { width: 16px; height: 16px; }
+
+    .progress-bar {
+      position: fixed; top: 0; left: 0; height: 3px;
+      background: linear-gradient(90deg, var(--verde-oscuro), var(--verde-medio));
+      z-index: 9999; width: 0%; transition: width .1s;
+    }
+  </style>
+</head>
+<body>
+
+<!-- ░░ PROGRESS BAR ░░ -->
+<div class="progress-bar" id="progressBar"></div>
+
+<!-- ░░ TOP BAR ░░ -->
+<div class="topbar">
+  <div>📍 Hueypoxtla, Estado de México &nbsp;|&nbsp; <a href="tel:5996880242">☎️ (599) 688-02-42</a> &nbsp;|&nbsp; <a href="tel:9845217373">📱 984 521 7373</a></div>
+  <div class="tb-icons">
+    <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      Facebook Oficial
+    </a>
+    <a href="https://wa.me/529845217373" target="_blank">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://hueypoxtla.gob.mx" target="_blank">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+      Sitio Oficial
+    </a>
+  </div>
+</div>
+
+<!-- ░░ NAVBAR ░░ -->
+<nav>
+  <div class="nav-brand">
+    <img src="LOGOHUEYPOXTLA.jpeg" alt="Escudo Hueypoxtla" onerror="this.style.display='none'" />
+    <div class="nav-brand-text">
+      <div class="nbt-top">Gobierno Municipal</div>
+      <div class="nbt-main">Hueypoxtla</div>
+      <div class="nbt-sub">Desarrollo Urbano</div>
+    </div>
+  </div>
+
+  <ul class="nav-links">
+    <li><a href="#inicio">Inicio</a></li>
+    <li><a href="#nosotros">Nosotros</a></li>
+    <li><a href="#tramites">Trámites</a></li>
+    <li><a href="#catalogo">Catálogo</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#video">Video</a></li>
+    <li><a href="#noticias">Noticias</a></li>
+    <li><a href="#horarios">Horarios</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <div class="nav-ctas">
+    <a href="https://hueypoxtla.gob.mx" target="_blank" class="btn btn-outline" style="border-color:var(--verde-oscuro);color:var(--verde-oscuro);font-size:.72rem;padding:.45rem .9rem;">
+      <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 014 10 15.3 15.3 0 01-4 10 15.3 15.3 0 01-4-10 15.3 15.3 0 014-10z"/></svg>
+      Sitio Oficial
+    </a>
+    <a href="https://wa.me/529845217373" target="_blank" class="btn btn-wa">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+      WhatsApp
+    </a>
+    <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="btn btn-fb">
+      <svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+      Facebook
+    </a>
+  </div>
+
+  <button class="hamburger" id="hamburger" aria-label="Menú">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- Mobile Menu -->
+<div class="mobile-menu" id="mobileMenu">
+  <a href="https://hueypoxtla.gob.mx" target="_blank" onclick="closeMobile()">🌐 Sitio Oficial del Gobierno</a>
+  <a href="#inicio" onclick="closeMobile()">Inicio</a>
+  <a href="#nosotros" onclick="closeMobile()">Nosotros</a>
+  <a href="#tramites" onclick="closeMobile()">Trámites</a>
+  <a href="#catalogo" onclick="closeMobile()">Catálogo</a>
+  <a href="#galeria" onclick="closeMobile()">Galería</a>
+  <a href="#video" onclick="closeMobile()">Video</a>
+  <a href="#noticias" onclick="closeMobile()">Noticias</a>
+  <a href="#horarios" onclick="closeMobile()">Horarios</a>
+  <a href="#contacto" onclick="closeMobile()">Contacto</a>
+</div>
+
+<!-- ░░ ALERT BANNER ░░ -->
+<div class="alert-banner">
+  <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+  <p><strong>Aviso:</strong> Nuestras oficinas atienden de Lunes a Viernes de 9:00 AM a 5:00 PM. Para consultas urgentes contáctenos por WhatsApp.</p>
+  <a href="https://wa.me/529845217373" target="_blank" class="btn btn-primary btn-sm" style="background:#fff;color:var(--dorado);">Contáctanos →</a>
+</div>
+
+<!-- ░░═══════════════════════════════════════
+     HERO
+═══════════════════════════════════════░░ -->
+<section id="inicio" style="padding:0;">
+  <div class="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-glow"></div>
+
+    <div class="hero-content">
+      <!-- Text -->
+      <div class="hero-text fade-up">
+        <div class="hero-badge">
+          <span></span> Gobierno 2025 – 2027
+        </div>
+        <h1>
+          Presidencia<br/>Municipal de<br/>
+          <span class="verde">Hueypoxtla</span><br/>
+          <span class="dorado">Desarrollo Urbano</span>
+        </h1>
+        <p>
+          Construimos el bienestar social de nuestra comunidad. Aquí encontrarás todo lo que necesitas para realizar tus trámites de manera rápida, transparente y eficiente.
+        </p>
+        <div class="hero-ctas">
+          <a href="#tramites" class="btn btn-primary btn-xl">Ver Trámites →</a>
+          <a href="https://wa.me/529845217373" target="_blank" class="btn btn-wa btn-xl">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            WhatsApp
+          </a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><div class="stat-num">4+</div><div class="stat-lbl">Trámites disponibles</div></div>
+          <div class="stat"><div class="stat-num">100%</div><div class="stat-lbl">Servicio gratuito</div></div>
+          <div class="stat"><div class="stat-num">2025</div><div class="stat-lbl">Periodo activo</div></div>
+        </div>
+      </div>
+
+      <!-- Carousel -->
+      <div class="hero-visual fade-up" style="transition-delay:.2s">
+        <div class="carousel-hero" id="carouselHero">
+          <div class="slide active">
+            <img src="imagenuno.jpeg" alt="Hueypoxtla imagen 1" onerror="this.parentElement.innerHTML='<div class=slide-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagenuno.jpeg</p></div>'" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">Presidencia Municipal de Hueypoxtla</div>
+          </div>
+          <div class="slide">
+            <img src="imagendos.jpeg" alt="Hueypoxtla imagen 2" onerror="this.parentElement.innerHTML='<div class=slide-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagendos.jpeg</p></div>'" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">Desarrollo Urbano Municipal</div>
+          </div>
+          <div class="slide">
+            <img src="imagentres.jpeg" alt="Hueypoxtla imagen 3" onerror="this.parentElement.innerHTML='<div class=slide-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagentres.jpeg</p></div>'" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">Servicios a la Comunidad</div>
+          </div>
+          <div class="slide">
+            <img src="imagencuatro.jpeg" alt="Hueypoxtla imagen 4" onerror="this.parentElement.innerHTML='<div class=slide-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagencuatro.jpeg</p></div>'" />
+            <div class="slide-overlay"></div>
+            <div class="slide-caption">Construye el Bienestar Social</div>
+          </div>
+          <div class="carousel-controls">
+            <button onclick="prevSlide()" aria-label="Anterior">&#8592;</button>
+            <button onclick="nextSlide()" aria-label="Siguiente">&#8594;</button>
+          </div>
+        </div>
+        <div class="carousel-dots" id="carouselDots">
+          <span class="active"></span><span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Services quick links -->
+<div class="services-band">
+  <div class="services-band-inner">
+    <div class="service-pill"><span class="dot"></span>Ruptura de Pavimento</div>
+    <div class="service-pill"><span class="dot"></span>Licencia de Construcción</div>
+    <div class="service-pill"><span class="dot"></span>Número Oficial</div>
+    <div class="service-pill"><span class="dot"></span>Alineamiento</div>
+    <div class="service-pill"><span class="dot"></span>Donación de Calle</div>
+    <div class="service-pill"><span class="dot"></span>Trámites Municipales</div>
+  </div>
+</div>
+
+<!-- ░░═══════════════════════════════════════
+     NOSOTROS
+═══════════════════════════════════════░░ -->
+<section id="nosotros">
+  <div class="container">
+    <div class="nosotros-grid">
+      <div class="nosotros-text fade-up">
+        <div class="section-tag">▸ Quiénes Somos</div>
+        <h2>Área de <span style="color:var(--verde-oscuro)">Desarrollo Urbano</span> de Hueypoxtla</h2>
+        <p>
+          Principalmente de planear, ordenar y regular el crecimiento territorial, la vivienda y la infraestructura en el municipio; buscando garantizar un desarrollo urbano sostenible funcional y armónico mediante el uso de planes de desarrollo, sonificasion y regularización de usos de suelo para mejor la calidad de vida.
+        </p>
+        <p>
+          Ordenamiento Territorial: Formular políticas y planes de desarrollo urbano (estatales, regionales y municipales) para ordenar asentamientos humanos.
+Regulación de Suelo: Determinar la zonificación y los usos de suelo permitidos, estableciendo normas para la construcción y aprovechamiento de espacios.
+Gestión de Infraestructura: Planear la obra pública y servicios básicos necesarios en los centros de población.
+Desarrollo Sostenible: Proteger el medio ambiente y buscar la equidad social en el crecimiento de las ciudades.
+        </p>
+        <div class="values-grid">
+          <div class="value-card">
+            <h4>🏛️ Transparencia</h4>
+            <p>Información clara y accesible para todos los ciudadanos del municipio.</p>
+          </div>
+          <div class="value-card">
+            <h4>⚡ Eficiencia</h4>
+            <p>Agilizamos tus trámites para que no pierdas tiempo innecesario.</p>
+          </div>
+          <div class="value-card">
+            <h4>🤝 Servicio</h4>
+            <p>Estamos aquí para servir y orientar a cada ciudadano de Hueypoxtla.</p>
+          </div>
+          <div class="value-card">
+            <h4>🌿 Bienestar</h4>
+            <p>Construimos una comunidad mejor para todos sus habitantes.</p>
+          </div>
+        </div>
+      </div>
+      <div class="nosotros-visual fade-up" style="transition-delay:.2s">
+        <div class="nos-logo">
+          <img src="LOGOHUEYPOXTLA.jpeg" alt="Logo Hueypoxtla" onerror="this.style.display='none'" />
+        </div>
+        <h3>Gobierno Municipal<br/>Hueypoxtla</h3>
+        <p>Construye el Bienestar Social de nuestra comunidad con compromiso, trabajo y transparencia.</p>
+        <span class="gobierno-periodo">Periodo 2025 – 2027</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     TRAMITES
+═══════════════════════════════════════░░ -->
+<section id="tramites">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Servicios Municipales</div>
+      <h2>Trámites y <span class="accent">Requisitos</span></h2>
+      <p>Consulta los documentos necesarios para cada trámite y llega preparado a nuestras oficinas.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="tramites-grid">
+
+      <!-- Ruptura de Pavimento -->
+      <div class="tramite-card fade-up">
+        <div class="tramite-card-header">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/><polyline points="10 9 9 9 8 9"/></svg>
+          </div>
+          <h3>Ruptura de Pavimento</h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">1</div><span>Copia de escritura, contrato de compra-venta o constancia ejidal (en caso de ejido)</span></div>
+            <div class="req-item"><div class="req-num">2</div><span>Copia del Croquis de ubicación (puede ser foto desde Google Maps)</span></div>
+            <div class="req-item"><div class="req-num">3</div><span>Copia del recibo predial al corriente</span></div>
+            <div class="req-item"><div class="req-num">4</div><span>Copia de una identificación oficial vigente</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Ruptura%20de%20Pavimento" target="_blank" class="btn btn-primary btn-sm">Consultar →</a>
+        </div>
+      </div>
+
+      <!-- Licencia de Construcción (simple) -->
+      <div class="tramite-card fade-up" style="transition-delay:.1s">
+        <div class="tramite-card-header" style="background:linear-gradient(135deg,#1a8a7a,#1a7a4a)">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 21V9"/></svg>
+          </div>
+          <h3>Licencia de Construcción <span style="font-weight:400;font-size:.8rem;">(Simple)</span></h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">1</div><span>Copia de escritura, contrato de compra-venta o constancia ejidal</span></div>
+            <div class="req-item"><div class="req-num">2</div><span>Copia del Croquis de ubicación del predio</span></div>
+            <div class="req-item"><div class="req-num">3</div><span>Planos con metros a construir (puede ser hecho a mano indicando las medidas)</span></div>
+            <div class="req-item"><div class="req-num">4</div><span>Copia de identificación oficial vigente</span></div>
+            <div class="req-item"><div class="req-num">5</div><span>Copia del último recibo de predial al corriente</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Licencia%20de%20Construcción" target="_blank" class="btn btn-primary btn-sm">Consultar →</a>
+        </div>
+      </div>
+
+      <!-- Número Oficial y Alineamiento -->
+      <div class="tramite-card fade-up" style="transition-delay:.2s">
+        <div class="tramite-card-header" style="background:linear-gradient(135deg,#c8893a,#e0a050)">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <h3>Número Oficial y Alineamiento</h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">1</div><span>Copia de escritura, contrato de compra-venta o constancia ejidal</span></div>
+            <div class="req-item"><div class="req-num">2</div><span>Copia del Croquis de ubicación (puede ser foto desde Google Maps)</span></div>
+            <div class="req-item"><div class="req-num">3</div><span>Copia del recibo predial al corriente</span></div>
+            <div class="req-item"><div class="req-num">4</div><span>Copia de una identificación oficial vigente</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Número%20Oficial%20y%20Alineamiento" target="_blank" class="btn btn-primary btn-sm" style="background:var(--dorado)">Consultar →</a>
+        </div>
+      </div>
+
+      <!-- Licencia de Construcción (con alineamiento) -->
+      <div class="tramite-card fade-up" style="transition-delay:.3s">
+        <div class="tramite-card-header" style="background:linear-gradient(135deg,#2c5282,#1a6a7a)">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Licencia de Construcción <span style="font-weight:400;font-size:.8rem;">(Con Alineamiento)</span></h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">1</div><span>Documento que acredite la propiedad, posesión del predio o contrato de arrendamiento</span></div>
+            <div class="req-item"><div class="req-num">2</div><span>Copia del Croquis de ubicación (puede ser foto de Google Maps)</span></div>
+            <div class="req-item"><div class="req-num">3</div><span>Copia del recibo predial al corriente</span></div>
+            <div class="req-item"><div class="req-num">4</div><span>Copia de identificación oficial vigente</span></div>
+            <div class="req-item"><div class="req-num">5</div><span>Copia del número oficial de la calle</span></div>
+            <div class="req-item"><div class="req-num">6</div><span>Copia del Alineamiento de la calle</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Licencia%20con%20Alineamiento" target="_blank" class="btn btn-primary btn-sm" style="background:#2c5282">Consultar →</a>
+        </div>
+      </div>
+
+      <!-- Donación de Calle -->
+      <div class="tramite-card fade-up" style="transition-delay:.4s">
+        <div class="tramite-card-header" style="background:linear-gradient(135deg,#6b46c1,#553c9a)">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 00-4-4H5a4 4 0 00-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 00-3-3.87M16 3.13a4 4 0 010 7.75"/></svg>
+          </div>
+          <h3>Donación de Calle <span style="font-weight:400;font-size:.8rem;">(Todos los Colindantes)</span></h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">1</div><span>Copia de escritura, contrato de compra-venta o constancia ejidal</span></div>
+            <div class="req-item"><div class="req-num">2</div><span>Copia de identificación oficial de todos los colindantes</span></div>
+            <div class="req-item"><div class="req-num">3</div><span>Copia del recibo predial al corriente de cada colindante</span></div>
+            <div class="req-item"><div class="req-num">4</div><span>Solicitud debidamente requisitada</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Donación%20de%20Calle" target="_blank" class="btn btn-primary btn-sm" style="background:#6b46c1">Consultar →</a>
+        </div>
+      </div>
+
+      <!-- Asesoría General -->
+      <div class="tramite-card fade-up" style="transition-delay:.5s">
+        <div class="tramite-card-header" style="background:linear-gradient(135deg,#b7791f,#c8893a)">
+          <div class="tramite-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M9.09 9a3 3 0 015.83 1c0 2-3 3-3 3"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg>
+          </div>
+          <h3>Asesoría y Orientación Ciudadana</h3>
+        </div>
+        <div class="tramite-card-body">
+          <div class="req-list">
+            <div class="req-item"><div class="req-num">✓</div><span>Orientación sobre qué trámite necesitas según tu caso</span></div>
+            <div class="req-item"><div class="req-num">✓</div><span>Lista completa de requisitos personalizados</span></div>
+            <div class="req-item"><div class="req-num">✓</div><span>Seguimiento de tu trámite en proceso</span></div>
+            <div class="req-item"><div class="req-num">✓</div><span>Atención presencial, telefónica o vía WhatsApp</span></div>
+          </div>
+        </div>
+        <div class="tramite-card-footer">
+          <a href="https://wa.me/529845217373?text=Hola,%20necesito%20asesoría%20sobre%20un%20trámite" target="_blank" class="btn btn-wa btn-sm">
+            <svg width="12" height="12" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir al WhatsApp
+          </a>
+        </div>
+      </div>
+
+    </div><!-- end tramites-grid -->
+  </div>
+</section>
+
+    </div><!-- end tramites-grid -->
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     CATÁLOGO OFICIAL DE TRÁMITES
+═══════════════════════════════════════░░ -->
+<section id="catalogo" style="background:var(--gris-claro);">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Catálogo Oficial</div>
+      <h2>Catálogo de <span class="accent">Trámites y Costos</span></h2>
+      <p>Información oficial sobre todos los servicios, tiempos de respuesta y costos en Unidades de Medida y Actualización (UMA).</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="catalogo-grid fade-up">
+
+      <!-- Alineamiento Oficial -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#1a7a4a,#1a8a7a)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 3h18M3 21h18M3 12h18"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Alineamiento Oficial de Calle</h3>
+          <p class="cat-desc">Documento para definir colindancias, restricciones y número oficial de un predio.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Croquis · Propiedad · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>5 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>5.67 UMA</strong> + excedentes</span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Alineamiento%20Oficial%20de%20Calle" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Número Oficial -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#c8893a,#e0a050)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Asignación de Número Oficial</h3>
+          <p class="cat-desc">Otorga el número oficial de un inmueble para identificación y escrituración.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Croquis · Propiedad · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>5 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>1.89 UMA</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Asignación%20de%20Número%20Oficial" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Cambio de Uso de Suelo -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#6b46c1,#553c9a)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M11 4H4a2 2 0 00-2 2v14a2 2 0 002 2h14a2 2 0 002-2v-7"/><path d="M18.5 2.5a2.121 2.121 0 013 3L12 15l-4 1 1-4 9.5-9.5z"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Cambio de Uso de Suelo</h3>
+          <p class="cat-desc">Permite modificar el uso autorizado de un predio o construcción existente.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Propiedad · Planos · Proyecto · Factibilidades</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>5 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>50 UMA</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Cambio%20de%20Uso%20de%20Suelo" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Cédula Informativa -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#1a8a7a,#148a60)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Cédula Informativa de Zonificación</h3>
+          <p class="cat-desc">Informa el uso de suelo permitido y las restricciones aplicables a un predio.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Croquis · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>3 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>2.84 UMA</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Cédula%20Informativa%20de%20Zonificación" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Convenio Ruptura de Pavimento -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#2c5282,#1a5a8a)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Convenio de Ruptura de Pavimento</h3>
+          <p class="cat-desc">Permiso para romper pavimento o banquetas por obras o instalaciones.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Propiedad · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>10 minutos</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>Variable</strong> según m² afectados</span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Convenio%20de%20Ruptura%20de%20Pavimento" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Terminación de Obra -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#276749,#1a7a4a)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Constancia de Terminación de Obra</h3>
+          <p class="cat-desc">Documento que acredita la conclusión de una obra previamente autorizada.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Licencia de Construcción · Solicitud · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>1 día hábil</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>4.33 UMA</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Constancia%20de%20Terminación%20de%20Obra" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Dictamen Técnico -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#b7791f,#c8893a)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Dictamen Técnico</h3>
+          <p class="cat-desc">Opinión técnica oficial sobre uso de suelo y viabilidad de construcción.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Croquis · Propiedad · ID</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>5 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>18 UMA</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Dictamen%20Técnico" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Licencia Construcción 20–60 m² -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#1a7a4a,#3dba78)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Licencia de Construcción <span class="cat-badge-size">20 m² – 60 m²</span></h3>
+          <p class="cat-desc">Permiso para construir, ampliar o modificar obras menores.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Propiedad · Alineamiento · Uso de Suelo · Planos</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>3 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>Según tipo de obra</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Licencia%20de%20Construcción%2020-60m2" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+      <!-- Licencia Construcción +60 m² -->
+      <div class="cat-card">
+        <div class="cat-icon-wrap" style="background:linear-gradient(135deg,#111,#2d3748)">
+          <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+        </div>
+        <div class="cat-body">
+          <h3>Licencia de Construcción <span class="cat-badge-size">+60 m²</span></h3>
+          <p class="cat-desc">Permiso para obras mayores, demoliciones o instalaciones especiales con DRO.</p>
+          <div class="cat-tags">
+            <span class="cat-tag tag-req">📋 Solicitud · Propiedad · Uso de Suelo · Planos firmados por DRO</span>
+          </div>
+          <div class="cat-meta">
+            <span class="cat-meta-item">⏱️ <strong>3 días hábiles</strong></span>
+            <span class="cat-meta-item cost">💰 <strong>Según tipo de obra</strong></span>
+          </div>
+        </div>
+        <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20Licencia%20de%20Construcción%20mayor%20a%2060m2" target="_blank" class="cat-cta">Consultar →</a>
+      </div>
+
+    </div><!-- end catalogo-grid -->
+
+    <div style="text-align:center;margin-top:2.5rem;" class="fade-up">
+      <p style="font-size:.78rem;color:var(--texto-suave);margin-bottom:1rem;">* Los costos en UMA son referenciales. Consulta el valor vigente de la UMA ante las autoridades competentes.</p>
+      <a href="https://wa.me/529845217373?text=Hola,%20quisiera%20información%20sobre%20los%20trámites%20de%20Desarrollo%20Urbano" target="_blank" class="btn btn-primary btn-lg">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Consultar por WhatsApp
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     GALERÍA
+═══════════════════════════════════════░░ -->
+<section id="galeria">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Multimedia</div>
+      <h2>Galería <span class="accent">Fotográfica</span></h2>
+      <p>Imágenes de nuestra comunidad y obras de desarrollo municipal.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="gallery-grid fade-up">
+      <div class="gal-item big" onclick="openModal(this)">
+        <img src="imagenuno.jpeg" alt="Galería 1" onerror="this.parentElement.innerHTML='<div class=gal-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagenuno.jpeg</p></div>'" />
+      </div>
+      <div class="gal-item" onclick="openModal(this)">
+        <img src="imagendos.jpeg" alt="Galería 2" onerror="this.parentElement.innerHTML='<div class=gal-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagendos.jpeg</p></div>'" />
+      </div>
+      <div class="gal-item" onclick="openModal(this)">
+        <img src="imagentres.jpeg" alt="Galería 3" onerror="this.parentElement.innerHTML='<div class=gal-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagentres.jpeg</p></div>'" />
+      </div>
+      <div class="gal-item" onclick="openModal(this)">
+        <img src="imagencuatro.jpeg" alt="Galería 4" onerror="this.parentElement.innerHTML='<div class=gal-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagencuatro.jpeg</p></div>'" />
+      </div>
+      <div class="gal-item" onclick="openModal(this)">
+        <img src="imagencinco.jpeg" alt="Galería 5" onerror="this.parentElement.innerHTML='<div class=gal-placeholder><svg fill=none stroke=currentColor stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg><p>imagencinco.jpeg</p></div>'" />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Modal galería -->
+<div class="modal-overlay" id="galleryModal" onclick="closeModal()">
+  <button class="modal-close" onclick="closeModal()">✕</button>
+  <div class="modal-content" onclick="event.stopPropagation()">
+    <img id="modalImg" src="" alt="Imagen ampliada" style="max-width:90vw;max-height:85vh;border-radius:12px;display:block;" />
+  </div>
+</div>
+
+<!-- ░░═══════════════════════════════════════
+     VIDEO
+═══════════════════════════════════════░░ -->
+<section id="video" style="padding:5rem 2rem;">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag" style="color:var(--verde-claro)">▸ Contenido Audiovisual</div>
+      <h2 style="color:#fff">Video <span style="color:var(--verde-medio)">Informativo</span></h2>
+      <p style="color:rgba(255,255,255,.55)">Conoce más sobre los servicios y el trabajo que realizamos en el área de Desarrollo Urbano.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="video-wrapper fade-up">
+      <video controls poster="imagenuno.jpeg" id="mainVideo">
+        <source src="videoinformativo.mp4" type="video/mp4" />
+        Tu navegador no soporta la reproducción de video.
+      </video>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     HORARIOS
+═══════════════════════════════════════░░ -->
+<section id="horarios">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Atención al Público</div>
+      <h2>Horarios de <span class="accent">Atención</span></h2>
+      <p>Visítanos en nuestras oficinas durante el siguiente horario.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="horarios-card fade-up">
+      <div class="horarios-card-header">
+        <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        <div>
+          <h3>Horario de Oficinas</h3>
+          <p style="font-size:.75rem;color:rgba(255,255,255,.7)">Presidencia Municipal – Área de Desarrollo Urbano</p>
+        </div>
+      </div>
+      <table class="horarios-table">
+        <tr>
+          <td>Lunes</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+        <tr>
+          <td>Martes</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+        <tr>
+          <td>Miércoles</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+        <tr>
+          <td>Jueves</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+        <tr>
+          <td>Viernes</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+          <td>Sábado</td>
+          <td>9:00 AM – 5:00 PM <span class="badge-open">Abierto</span></td>
+        </tr>
+        <tr class="cerrado">
+          <td>Domingo</td>
+          <td><span class="badge-closed">Cerrado</span></td>
+        </tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     PREGUNTAS FRECUENTES
+═══════════════════════════════════════░░ -->
+<section id="preguntas" style="background:var(--blanco)">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ FAQ</div>
+      <h2>Preguntas <span class="accent">Frecuentes</span></h2>
+      <p>Resolvemos tus dudas más comunes sobre los trámites municipales.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="accordion fade-up">
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Qué documentos necesito para cualquier trámite?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          Para la mayoría de los trámites necesitarás: copia de escritura o contrato de compra-venta del inmueble, copia del recibo predial al corriente, croquis de ubicación del predio (puede ser una captura de Google Maps) y copia de identificación oficial vigente (INE, pasaporte, etc.).
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Cuánto tiempo tarda en procesarse mi trámite?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          El tiempo varía según el tipo de trámite. En general, los trámites sencillos como número oficial pueden realizarse el mismo día. Los más complejos como licencias de construcción pueden tomar entre 3 y 10 días hábiles. Te recomendamos consultar directamente al área o por WhatsApp para obtener tiempos exactos.
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Tiene costo realizar los trámites?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          Algunos trámites tienen un costo administrativo establecido por el reglamento municipal. Le recomendamos consultar directamente con nuestras oficinas o por WhatsApp para conocer el costo específico de su trámite antes de acudir.
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Puedo iniciar mi trámite en línea o por WhatsApp?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          Puedes consultar los requisitos, aclarar dudas y recibir orientación personalizada por WhatsApp al número (984) 521-7373. Sin embargo, la entrega de documentos y firma de solicitudes se realiza de manera presencial en nuestras oficinas dentro de la Presidencia Municipal de Hueypoxtla.
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Qué hago si no tengo escritura de mi propiedad?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          Si tu propiedad es ejidal, puedes presentar una constancia ejidal emitida por el comisariado ejidal. En otros casos, un contrato de compra-venta notariado puede ser válido. Te recomendamos acercarte a nuestras oficinas o contactarnos por WhatsApp para evaluar tu caso específico y orientarte sobre los documentos alternativos que podría aceptarse.
+        </div>
+      </div>
+
+      <div class="accordion-item">
+        <button class="accordion-trigger" onclick="toggleAcc(this)">
+          ¿Dónde están ubicadas las oficinas de Desarrollo Urbano?
+          <span class="arrow">▼</span>
+        </button>
+        <div class="accordion-body">
+          El Área de Desarrollo Urbano se encuentra dentro de la Presidencia Municipal de Hueypoxtla, Estado de México. Para ubicación exacta, consulta el mapa en esta misma página o contáctanos por WhatsApp para recibir indicaciones precisas.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     NOTICIAS / BLOG
+═══════════════════════════════════════░░ -->
+<section id="noticias" style="background:var(--gris-claro)">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Blog Municipal</div>
+      <h2>Noticias y <span class="accent">Avisos</span></h2>
+      <p>Mantente informado sobre las últimas novedades del municipio.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="noticias-grid">
+      <div class="noticia-card fade-up">
+        <div class="noticia-img">
+          <img src="imagenuno.jpeg" alt="Noticia 1" onerror="this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;\'><svg width=40 height=40 fill=none stroke=rgba(255,255,255,.3) stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg></div>'" />
+          <div class="noticia-cat">Desarrollo Urbano</div>
+        </div>
+        <div class="noticia-body">
+          <div class="date">📅 Abril 2025</div>
+          <h4>Nuevos Trámites Digitalizados para Mayor Eficiencia</h4>
+          <p>El área de Desarrollo Urbano implementa mejoras en sus procesos para agilizar la atención ciudadana y reducir tiempos de respuesta.</p>
+          <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="noticia-link">Leer más →</a>
+        </div>
+      </div>
+
+      <div class="noticia-card fade-up" style="transition-delay:.1s">
+        <div class="noticia-img">
+          <img src="imagendos.jpeg" alt="Noticia 2" onerror="this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;\'><svg width=40 height=40 fill=none stroke=rgba(255,255,255,.3) stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg></div>'" />
+          <div class="noticia-cat">Obras</div>
+        </div>
+        <div class="noticia-body">
+          <div class="date">📅 Marzo 2025</div>
+          <h4>Avance en Obras de Infraestructura Municipal</h4>
+          <p>Se continúa trabajando en la mejora de calles y servicios básicos para el bienestar de todos los habitantes de Hueypoxtla.</p>
+          <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="noticia-link">Leer más →</a>
+        </div>
+      </div>
+
+      <div class="noticia-card fade-up" style="transition-delay:.2s">
+        <div class="noticia-img">
+          <img src="imagentres.jpeg" alt="Noticia 3" onerror="this.parentElement.innerHTML='<div style=\'width:100%;height:100%;display:flex;align-items:center;justify-content:center;\'><svg width=40 height=40 fill=none stroke=rgba(255,255,255,.3) stroke-width=1.5 viewBox=\'0 0 24 24\'><rect x=3 y=3 width=18 height=18 rx=2/><circle cx=8.5 cy=8.5 r=1.5/><polyline points=\'21 15 16 10 5 21\'/></svg></div>'" />
+          <div class="noticia-cat">Aviso</div>
+        </div>
+        <div class="noticia-body">
+          <div class="date">📅 Enero 2025</div>
+          <h4>Inicio del Periodo de Gobierno 2025-2027</h4>
+          <p>Con el lema "Construye el Bienestar Social", la nueva administración presenta su programa de trabajo para el beneficio de la comunidad.</p>
+          <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="noticia-link">Leer más →</a>
+        </div>
+      </div>
+    </div>
+
+    <div style="text-align:center;margin-top:2.5rem">
+      <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="btn btn-outline btn-lg">Ver todas las noticias en Facebook →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     MAPA
+═══════════════════════════════════════░░ -->
+<section id="mapa">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Ubicación</div>
+      <h2>¿Dónde <span class="accent">Encontrarnos?</span></h2>
+      <p>Presidencia Municipal de Hueypoxtla, Estado de México.</p>
+      <div class="divider"></div>
+    </div>
+    <div class="map-wrapper fade-up">
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15005.643464973999!2d-99.0886464715004!3d19.90708367103008!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d1858a4e9fc92d%3A0x405e465bedd35e20!2sPalacio%20Municipal%20Villa%20de%20Hueypoxtla!5e0!3m2!1ses-419!2smx!4v1778117723072!5m2!1ses-419!2smx" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación Presidencia Municipal Hueypoxtla">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     CONTACTO
+═══════════════════════════════════════░░ -->
+<section id="contacto">
+  <div class="container">
+    <div class="section-header fade-up">
+      <div class="section-tag">▸ Contáctanos</div>
+      <h2>Ponte en <span class="accent">Contacto</span></h2>
+      <p>Estamos listos para atenderte y orientarte en cualquier trámite.</p>
+      <div class="divider"></div>
+    </div>
+
+    <div class="contact-grid">
+      <!-- Info -->
+      <div class="contact-info fade-up">
+        <h3>Información de Contacto</h3>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.06 1.18 2 2 0 012.04 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.08 6.08l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <label>Teléfono Fijo (Oficina)</label>
+            <p><a href="tel:5996880242">(599) 688-02-42</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon" style="background:var(--verde-teal)">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.81 19.79 19.79 0 01.06 1.18 2 2 0 012.04 0h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.08 6.08l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <label>Teléfono / WhatsApp</label>
+            <p><a href="tel:9845217373">(984) 521-7373</a></p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <label>Dirección</label>
+            <p>Presidencia Municipal de Hueypoxtla<br/>Estado de México</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <label>Horario</label>
+            <p>Lunes a Viernes: 9:00 AM – 5:00 PM</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-icon" style="background:var(--dorado)">
+            <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          </div>
+          <div class="contact-item-text">
+            <label>Facebook Oficial</label>
+            <p><a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank">@GobiernoHueypoxtla</a></p>
+          </div>
+        </div>
+
+        <div class="social-btns">
+          <a href="https://wa.me/529845217373" target="_blank" class="btn btn-wa btn-lg">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+            Escribir por WhatsApp
+          </a>
+          <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="btn btn-fb btn-lg">
+            <svg width="18" height="18" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            Seguirnos en Facebook
+          </a>
+        </div>
+      </div>
+
+      <!-- Form -->
+      <div class="contact-form fade-up" style="transition-delay:.2s">
+        <h3>📨 Envíanos un Mensaje</h3>
+        <div class="form-row">
+          <div class="form-group">
+            <label>Nombre *</label>
+            <input type="text" id="fNombre" placeholder="Tu nombre completo" required />
+          </div>
+          <div class="form-group">
+            <label>Apellido</label>
+            <input type="text" id="fApellido" placeholder="Tu apellido" />
+          </div>
+        </div>
+        <div class="form-group">
+          <label>Teléfono de Contacto</label>
+          <input type="tel" id="fTel" placeholder="Ej: 984 000 0000" />
+        </div>
+        <div class="form-group">
+          <label>Tipo de Trámite</label>
+          <select id="fTramite">
+            <option value="">— Selecciona un trámite —</option>
+            <option>Ruptura de Pavimento</option>
+            <option>Licencia de Construcción</option>
+            <option>Número Oficial y Alineamiento</option>
+            <option>Donación de Calle</option>
+            <option>Asesoría General</option>
+            <option>Otro</option>
+          </select>
+        </div>
+        <div class="form-group">
+          <label>Mensaje o Consulta *</label>
+          <textarea id="fMensaje" placeholder="Describe tu consulta o el trámite que deseas realizar..."></textarea>
+        </div>
+        <button class="btn btn-primary btn-lg" style="width:100%" onclick="submitForm()">
+          Enviar Consulta por WhatsApp →
+        </button>
+        <div class="form-success" id="formSuccess">
+          ✅ ¡Mensaje enviado! Nos pondremos en contacto contigo pronto.
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ░░═══════════════════════════════════════
+     CTA SECTION
+═══════════════════════════════════════░░ -->
+<div class="cta-section">
+  <div class="container">
+    <h2>¿Listo para iniciar tu trámite?</h2>
+    <p>Contáctanos hoy mismo y te orientamos sobre los requisitos necesarios para tu caso.</p>
+    <div class="cta-btns">
+      <a href="https://wa.me/529845217373" target="_blank" class="btn btn-wa btn-xl">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        Contactar por WhatsApp
+      </a>
+      <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" class="btn btn-fb btn-xl">
+        <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        Visitar Facebook
+      </a>
+      <a href="#tramites" class="btn btn-outline btn-xl" style="border-color:rgba(255,255,255,.4);color:#fff;">Ver Trámites</a>
+    </div>
+  </div>
+</div>
+
+<!-- ░░═══════════════════════════════════════
+     FOOTER
+═══════════════════════════════════════░░ -->
+<footer>
+  <div class="footer-grid">
+    <div class="footer-brand">
+      <img src="LOGOHUEYPOXTLA.jpeg" alt="Logo Hueypoxtla" onerror="this.style.display='none'" />
+      <p>Gobierno Municipal de Hueypoxtla – Área de Desarrollo Urbano. Construimos el Bienestar Social de nuestra comunidad con transparencia, eficiencia y compromiso. Periodo 2025-2027.</p>
+      <div style="display:flex;gap:.8rem;margin-top:1rem">
+        <a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank" style="width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;transition:background .2s;" onmouseover="this.style.background='#1877F2'" onmouseout="this.style.background='rgba(255,255,255,.1)'">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+        </a>
+        <a href="https://wa.me/529845217373" target="_blank" style="width:36px;height:36px;background:rgba(255,255,255,.1);border-radius:8px;display:flex;align-items:center;justify-content:center;color:#fff;transition:background .2s;" onmouseover="this.style.background='#25D366'" onmouseout="this.style.background='rgba(255,255,255,.1)'">
+          <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h4>Trámites</h4>
+      <ul>
+        <li><a href="#tramites">Ruptura de Pavimento</a></li>
+        <li><a href="#tramites">Licencia de Construcción</a></li>
+        <li><a href="#tramites">Número Oficial</a></li>
+        <li><a href="#tramites">Alineamiento</a></li>
+        <li><a href="#tramites">Donación de Calle</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Información</h4>
+      <ul>
+        <li><a href="#nosotros">Quiénes Somos</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#video">Video Informativo</a></li>
+        <li><a href="#noticias">Noticias</a></li>
+        <li><a href="#horarios">Horarios</a></li>
+        <li><a href="#preguntas">Preguntas Frecuentes</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-col">
+      <h4>Contacto</h4>
+      <ul>
+        <li><a href="https://hueypoxtla.gob.mx" target="_blank">🌐 hueypoxtla.gob.mx</a></li>
+        <li><a href="tel:9845217373">📞 (984) 521-7373</a></li>
+        <li><a href="https://wa.me/529845217373" target="_blank">💬 WhatsApp</a></li>
+        <li><a href="https://www.facebook.com/GobiernoHueypoxtla/" target="_blank">👍 Facebook</a></li>
+        <li><a href="#mapa">📍 Ver Mapa</a></li>
+        <li><a href="#contacto">✉️ Formulario</a></li>
+      </ul>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>© 2025 Gobierno Municipal de Hueypoxtla. Todos los derechos reservados.</p>
+    <p>Periodo 2025–2027 · Construye el Bienestar Social</p>
+  </div>
+</footer>
+
+<!-- ░░ CHATBOT ░░ -->
+<button class="chat-fab" id="chatFab" onclick="toggleChat()" aria-label="Abrir asistente virtual">
+  <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+    <path d="M21 15a2 2 0 01-2 2H7l-4 4V5a2 2 0 012-2h14a2 2 0 012 2z"/>
+  </svg>
+  <span class="chat-badge" id="chatBadge">1</span>
+</button>
+
+<div class="chatbot-window" id="chatbotWindow">
+  <div class="chat-header">
+    <div class="chat-avatar">
+      <svg fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 2a10 10 0 100 20A10 10 0 0012 2z"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" y1="9" x2="9.01" y2="9"/><line x1="15" y1="9" x2="15.01" y2="9"/></svg>
+    </div>
+    <div class="chat-header-info">
+      <strong>Asistente Virtual</strong>
+      <span>Desarrollo Urbano · Hueypoxtla</span>
+    </div>
+    <div class="chat-status"></div>
+    <button class="chat-close-btn" onclick="toggleChat()">✕</button>
+  </div>
+
+  <div class="chat-messages" id="chatMessages">
+    <!-- Messages injected by JS -->
+  </div>
+
+  <div class="chat-typing" id="chatTyping">
+    <div class="typing-dot"></div>
+    <div class="typing-dot"></div>
+    <div class="typing-dot"></div>
+  </div>
+
+  <div class="chat-quick" id="quickReplies">
+    <button class="qbtn" onclick="sendQuick('¿Cuáles son los horarios de atención?')">🕘 Horarios</button>
+    <button class="qbtn" onclick="sendQuick('¿Qué trámites ofrecen?')">📋 Trámites</button>
+    <button class="qbtn" onclick="sendQuick('Requisitos licencia de construcción')">🏗️ Licencia</button>
+    <button class="qbtn" onclick="sendQuick('¿Cómo los contacto?')">📞 Contacto</button>
+    <button class="qbtn" onclick="sendQuick('Ruptura de pavimento requisitos')">🛣️ Pavimento</button>
+    <button class="qbtn" onclick="sendQuick('¿Dónde están ubicados?')">📍 Ubicación</button>
+    <button class="qbtn" onclick="sendQuick('Cédula informativa de zonificación')">📄 Zonificación</button>
+    <button class="qbtn" onclick="sendQuick('Cambio de uso de suelo')">🔄 Uso de Suelo</button>
+    <button class="qbtn" onclick="sendQuick('¿Cuánto vale la UMA?')">💰 Costos UMA</button>
+  </div>
+
+  <div class="chat-input-row">
+    <input class="chat-input" id="chatInput" type="text" placeholder="Escribe tu pregunta..." 
+           onkeydown="if(event.key==='Enter')sendMessage()" autocomplete="off" />
+    <a href="https://wa.me/529845217373?text=Hola,%20necesito%20información%20sobre%20un%20trámite%20de%20Desarrollo%20Urbano" target="_blank"
+       title="Continuar en WhatsApp"
+       style="width:38px;height:38px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;flex-shrink:0;transition:background .2s,transform .15s;"
+       onmouseover="this.style.background='#1da851';this.style.transform='scale(1.1)'"
+       onmouseout="this.style.background='#25D366';this.style.transform='scale(1)'">
+      <svg width="18" height="18" fill="white" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+    <button class="chat-send" onclick="sendMessage()" aria-label="Enviar">
+      <svg fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ░░ FLOATING BUTTONS ░░ -->
+<a href="https://wa.me/529845217373" target="_blank" class="whatsapp-float" title="Contáctanos por WhatsApp">
+  <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+</a>
+
+<button class="back-to-top" id="backToTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Volver arriba">▲</button>
+
+<!-- ░░ JAVASCRIPT ░░ -->
+<script>
+  /* ── Progress bar ── */
+  window.addEventListener('scroll', () => {
+    const prog = (window.scrollY / (document.body.scrollHeight - window.innerHeight)) * 100;
+    document.getElementById('progressBar').style.width = prog + '%';
+
+    /* Back to top */
+    const btn = document.getElementById('backToTop');
+    btn.classList.toggle('visible', window.scrollY > 400);
+  });
+
+  /* ── Hamburger ── */
+  document.getElementById('hamburger').addEventListener('click', () => {
+    document.getElementById('mobileMenu').classList.toggle('active');
+  });
+  function closeMobile() { document.getElementById('mobileMenu').classList.remove('active'); }
+
+  /* ── Carousel ── */
+  let currentSlide = 0;
+  const slides = document.querySelectorAll('.carousel-hero .slide');
+  const dots = document.querySelectorAll('.carousel-dots span');
+  let carouselTimer = setInterval(nextSlide, 4500);
+
+  function goToSlide(n) {
+    slides[currentSlide].classList.remove('active');
+    dots[currentSlide].classList.remove('active');
+    currentSlide = (n + slides.length) % slides.length;
+    slides[currentSlide].classList.add('active');
+    dots[currentSlide].classList.add('active');
+  }
+  function nextSlide() { goToSlide(currentSlide + 1); }
+  function prevSlide() { goToSlide(currentSlide - 1); }
+
+  dots.forEach((d, i) => d.addEventListener('click', () => {
+    clearInterval(carouselTimer);
+    goToSlide(i);
+    carouselTimer = setInterval(nextSlide, 4500);
+  }));
+
+  /* ── Accordion ── */
+  function toggleAcc(btn) {
+    const body = btn.nextElementSibling;
+    const isOpen = body.classList.contains('open');
+    // close all
+    document.querySelectorAll('.accordion-body').forEach(b => b.classList.remove('open'));
+    document.querySelectorAll('.accordion-trigger').forEach(b => b.classList.remove('open'));
+    if (!isOpen) {
+      body.classList.add('open');
+      btn.classList.add('open');
+    }
+  }
+
+  /* ── Gallery Modal ── */
+  function openModal(el) {
+    const img = el.querySelector('img');
+    if (!img) return;
+    document.getElementById('modalImg').src = img.src;
+    document.getElementById('modalImg').alt = img.alt;
+    document.getElementById('galleryModal').classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+  function closeModal() {
+    document.getElementById('galleryModal').classList.remove('active');
+    document.body.style.overflow = '';
+  }
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  /* ── Contact Form → WhatsApp ── */
+  function submitForm() {
+    const nombre = document.getElementById('fNombre').value.trim();
+    const tel = document.getElementById('fTel').value.trim();
+    const tramite = document.getElementById('fTramite').value;
+    const mensaje = document.getElementById('fMensaje').value.trim();
+
+    if (!nombre || !mensaje) {
+      alert('Por favor completa los campos obligatorios: Nombre y Mensaje.');
+      return;
+    }
+
+    const text = encodeURIComponent(
+      `Hola, mi nombre es ${nombre}${tel ? ' (' + tel + ')' : ''}.\n` +
+      (tramite ? `Trámite de interés: ${tramite}\n` : '') +
+      `Consulta: ${mensaje}`
+    );
+    window.open(`https://wa.me/529845217373?text=${text}`, '_blank');
+
+    document.getElementById('formSuccess').style.display = 'block';
+    setTimeout(() => { document.getElementById('formSuccess').style.display = 'none'; }, 5000);
+  }
+
+  /* ── Scroll animations ── */
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+      }
+    });
+  }, { threshold: 0.12 });
+
+  document.querySelectorAll('.fade-up').forEach(el => observer.observe(el));
+
+  /* ── CHATBOT ── */
+  const BOT_NAME = 'Asistente';
+  let chatOpen = false;
+
+  const KB = [
+    {
+      keys: ['hola','buenos','buenas','hey','buen dia','buenas tardes','buenas noches','saludos'],
+      ans: '¡Hola! 👋 Bienvenido al asistente virtual de <strong>Desarrollo Urbano – Hueypoxtla</strong>. Estoy aquí para orientarte sobre nuestros trámites y servicios. ¿En qué te puedo ayudar?'
+    },
+    {
+      keys: ['horario','hora','atencion','cuando abren','abren','cierran','oficina horario','dias','lunes','viernes'],
+      ans: '🕘 <strong>Horario de Atención:</strong><br>Lunes a Viernes: <strong>9:00 AM – 5:00 PM</strong><br>Sábado y Domingo: Cerrado.<br><br>Para urgencias puedes escribirnos por WhatsApp al <strong>(984) 521-7373</strong>.'
+    },
+    {
+      keys: ['tramite','tramites','servicio','servicios','que ofrecen','que hacen'],
+      ans: '📋 <strong>Nuestros trámites disponibles:</strong><br>1. Ruptura de Pavimento<br>2. Licencia de Construcción (Simple)<br>3. Licencia de Construcción (con Alineamiento)<br>4. Número Oficial y Alineamiento<br>5. Donación de Calle<br>6. Asesoría y Orientación Ciudadana<br><br>¿Sobre cuál quieres más información?'
+    },
+    {
+      keys: ['licencia construccion','licencia de construccion','construir','construccion','edificar'],
+      ans: '🏗️ <strong>Licencia de Construcción (Simple):</strong><br>1. Copia de escritura o contrato de compra-venta<br>2. Croquis de ubicación del predio<br>3. Planos con metros a construir<br>4. Identificación oficial vigente<br>5. Recibo predial al corriente<br><br><strong>Con Alineamiento también requiere:</strong><br>6. Copia del número oficial de la calle<br>7. Copia del Alineamiento de la calle'
+    },
+    {
+      keys: ['pavimento','ruptura','ruptura de pavimento','romper calle'],
+      ans: '🛣️ <strong>Requisitos – Ruptura de Pavimento:</strong><br>1. Copia de escritura o contrato de compra-venta (o constancia ejidal)<br>2. Croquis de ubicación (foto de Google Maps es válida)<br>3. Copia del recibo predial al corriente<br>4. Copia de identificación oficial vigente'
+    },
+    {
+      keys: ['numero oficial','alineamiento','numero de calle','calle numero'],
+      ans: '📍 <strong>Requisitos – Número Oficial y Alineamiento:</strong><br>1. Copia de escritura o contrato de compra-venta<br>2. Croquis de ubicación (foto de Google Maps es válida)<br>3. Copia del recibo predial al corriente<br>4. Copia de identificación oficial vigente'
+    },
+    {
+      keys: ['donacion','donacion de calle','colindante','colindantes','donar calle'],
+      ans: '🤝 <strong>Requisitos – Donación de Calle:</strong><br>(Todos los colindantes deben presentar)<br>1. Copia de escritura o constancia ejidal<br>2. Identificación oficial de cada colindante<br>3. Recibo predial al corriente de cada colindante<br>4. Solicitud debidamente requisitada'
+    },
+    {
+      keys: ['telefono','numero','llamar','contacto','comunicar','contactar','whatsapp','facebook'],
+      ans: '📞 <strong>Datos de Contacto:</strong><br>☎️ Teléfono Fijo: <strong>(599) 688-02-42</strong><br>📱 WhatsApp: <strong>(984) 521-7373</strong><br>👍 Facebook: <strong>@GobiernoHueypoxtla</strong><br><br>Horario de atención: Lunes a Viernes 9:00 AM – 5:00 PM.'
+    },
+    {
+      keys: ['ubicacion','donde','direccion','como llegar','donde estan','oficinas'],
+      ans: '📍 Nos encontramos en la <strong>Presidencia Municipal de Hueypoxtla</strong>, Estado de México.<br><br>Puedes ver el mapa en la sección <strong>"¿Dónde Encontrarnos?"</strong> de esta misma página. También puedes llamarnos al <strong>(599) 688-02-42</strong> para indicaciones.'
+    },
+    {
+      keys: ['escritura','predial','croquis','identificacion','documentos','requisito','requisitos'],
+      ans: '📄 <strong>Documentos base para casi todos los trámites:</strong><br>✔ Copia de escritura o contrato de compra-venta (o constancia ejidal si aplica)<br>✔ Copia del recibo predial al corriente<br>✔ Croquis de ubicación (puede ser foto de Google Maps)<br>✔ Copia de identificación oficial vigente (INE, pasaporte, etc.)<br><br>Cada trámite puede requerir documentos adicionales.'
+    },
+    {
+      keys: ['costo','cobran','precio','pago','gratis','gratuito','cuanto cuesta'],
+      ans: '💰 Algunos trámites tienen un costo administrativo establecido por el reglamento municipal. Te recomendamos consultar el costo específico de tu trámite por WhatsApp al <strong>(984) 521-7373</strong> o llamando al <strong>(599) 688-02-42</strong> antes de acudir.'
+    },
+    {
+      keys: ['tiempo','dias','cuanto tarda','demora','plazo','rapido'],
+      ans: '⏱️ Los tiempos varían según el trámite:<br>• Trámites sencillos (Número Oficial): <strong>mismo día</strong><br>• Licencias de Construcción: <strong>3 a 10 días hábiles</strong><br><br>Para tu caso específico contáctanos al <strong>(984) 521-7373</strong>.'
+    },
+    {
+      keys: ['ejido','ejidal','constancia ejidal','terreno ejido'],
+      ans: '🌾 Si tu propiedad es de régimen ejidal, puedes presentar una <strong>constancia ejidal</strong> emitida por el Comisariado Ejidal como sustituto de la escritura. Acércate a nuestras oficinas o consúltanos por WhatsApp para más detalles.'
+    },
+    {
+      keys: ['alineamiento oficial','alineamiento de calle','colindancias','restricciones'],
+      ans: '📐 <strong>Alineamiento Oficial de Calle:</strong><br>Define colindancias, restricciones y número oficial de un predio.<br><br>📋 Requisitos: Solicitud, croquis, comprobante de propiedad e identificación.<br>⏱️ Tiempo: <strong>5 días hábiles</strong><br>💰 Costo: <strong>5.67 UMA</strong> + excedentes'
+    },
+    {
+      keys: ['cedula informativa','zonificacion','uso de suelo permitido','cedula zonificacion'],
+      ans: '📄 <strong>Cédula Informativa de Zonificación:</strong><br>Informa el uso de suelo permitido y restricciones de un predio.<br><br>📋 Requisitos: Solicitud, croquis e identificación.<br>⏱️ Tiempo: <strong>3 días hábiles</strong><br>💰 Costo: <strong>2.84 UMA</strong>'
+    },
+    {
+      keys: ['cambio de uso','cambio uso suelo','cambiar uso','uso de suelo'],
+      ans: '🔄 <strong>Cambio de Uso de Suelo:</strong><br>Permite modificar el uso autorizado de un predio o construcción.<br><br>📋 Requisitos: Solicitud, documentos de propiedad, planos, proyecto y factibilidades.<br>⏱️ Tiempo: <strong>5 días hábiles</strong><br>💰 Costo: <strong>50 UMA</strong>'
+    },
+    {
+      keys: ['terminacion de obra','constancia terminacion','obra terminada','conclusion de obra'],
+      ans: '✅ <strong>Constancia de Terminación de Obra:</strong><br>Acredita la conclusión de una obra previamente autorizada.<br><br>📋 Requisitos: Licencia de construcción, solicitud e identificación.<br>⏱️ Tiempo: <strong>1 día hábil</strong><br>💰 Costo: <strong>4.33 UMA</strong>'
+    },
+    {
+      keys: ['dictamen tecnico','dictamen','opinion tecnica','viabilidad'],
+      ans: '🔍 <strong>Dictamen Técnico:</strong><br>Opinión técnica oficial sobre uso de suelo y viabilidad de construcción.<br><br>📋 Requisitos: Solicitud, croquis, propiedad e identificación.<br>⏱️ Tiempo: <strong>5 días hábiles</strong><br>💰 Costo: <strong>18 UMA</strong>'
+    },
+    {
+      keys: ['uma','unidad de medida','valor uma','cuanto es uma'],
+      ans: '💡 <strong>UMA (Unidad de Medida y Actualización):</strong><br>Es la referencia económica usada para calcular costos de trámites. Su valor es actualizado anualmente por el INEGI.<br><br>Consulta el valor vigente en <strong>www.inegi.org.mx</strong> o pregúntanos directamente al <strong>(599) 688-02-42</strong>.'
+    },
+    {
+      keys: ['dro','director responsable','responsable de obra'],
+      ans: '🏗️ <strong>DRO (Director Responsable de Obra):</strong><br>Para licencias de construcción mayores a 60 m², los planos deben estar <strong>firmados por un DRO</strong> (profesionista certificado). Si necesitas orientación para contratar uno, contáctanos al <strong>(984) 521-7373</strong>.'
+    },
+    {
+      keys: ['gobierno','presidencia','municipio','alcalde','presidente'],
+      ans: '🏛️ Somos el <strong>Área de Desarrollo Urbano de la Presidencia Municipal de Hueypoxtla</strong>, Estado de México. Periodo de gobierno <strong>2025-2027</strong> bajo el lema "Construye el Bienestar Social".'
+    },
+    {
+      keys: ['gracias','muchas gracias','ok gracias','perfecto','listo','excelente'],
+      ans: '😊 ¡Con gusto! Recuerda que también puedes contactarnos directamente:<br>📞 <strong>(599) 688-02-42</strong><br>📱 WhatsApp: <strong>(984) 521-7373</strong><br><br>Que tengas un excelente día. 🌿'
+    },
+  ];
+
+  function botReply(text) {
+    const t = text.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+    for (const entry of KB) {
+      if (entry.keys.some(k => t.includes(k.normalize('NFD').replace(/[\u0300-\u036f]/g,'')))) {
+        return entry.ans;
+      }
+    }
+    return '🤔 No encontré información específica sobre eso. Para una respuesta más precisa puedes:<br>📞 Llamar al <strong>(599) 688-02-42</strong><br>📱 WhatsApp: <strong>(984) 521-7373</strong><br>👍 Facebook: @GobiernoHueypoxtla<br><br>¡Estamos para servirte!';
+  }
+
+  function appendMsg(html, who) {
+    const msgs = document.getElementById('chatMessages');
+    const div = document.createElement('div');
+    div.className = 'msg ' + who;
+    if (who === 'bot') {
+      div.innerHTML = `<div class="msg-avatar">DU</div><div class="msg-bubble">${html}</div>`;
+    } else {
+      div.innerHTML = `<div class="msg-bubble">${html}</div>`;
+    }
+    msgs.appendChild(div);
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function showTyping(show) {
+    document.getElementById('chatTyping').classList.toggle('show', show);
+    const msgs = document.getElementById('chatMessages');
+    msgs.scrollTop = msgs.scrollHeight;
+  }
+
+  function sendMessage() {
+    const input = document.getElementById('chatInput');
+    const text = input.value.trim();
+    if (!text) return;
+    input.value = '';
+    appendMsg(text, 'user');
+    showTyping(true);
+    setTimeout(() => {
+      showTyping(false);
+      appendMsg(botReply(text), 'bot');
+    }, 900 + Math.random() * 500);
+  }
+
+  function sendQuick(text) {
+    document.getElementById('chatInput').value = text;
+    sendMessage();
+  }
+
+  function toggleChat() {
+    chatOpen = !chatOpen;
+    document.getElementById('chatbotWindow').classList.toggle('open', chatOpen);
+    document.getElementById('chatBadge').style.display = chatOpen ? 'none' : 'flex';
+    if (chatOpen && document.getElementById('chatMessages').children.length === 0) {
+      setTimeout(() => {
+        showTyping(true);
+        setTimeout(() => {
+          showTyping(false);
+          appendMsg('👋 ¡Hola! Soy el asistente virtual del área de <strong>Desarrollo Urbano de Hueypoxtla</strong>.<br><br>Puedo orientarte sobre trámites, requisitos, horarios, contacto y más. ¿En qué te ayudo hoy?', 'bot');
+        }, 800);
+      }, 200);
+    }
+  }
+  const sections = document.querySelectorAll('section[id], div[id]');
+  window.addEventListener('scroll', () => {
+    let current = '';
+    sections.forEach(s => {
+      if (window.scrollY >= s.offsetTop - 120) current = s.id;
+    });
+    document.querySelectorAll('.nav-links a').forEach(a => {
+      a.style.color = a.getAttribute('href') === '#' + current ? 'var(--verde-oscuro)' : '';
+    });
+  });
+</script>
+
+</body>
+</html>
